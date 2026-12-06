@@ -1,5 +1,78 @@
 [
   {
+    "name": "Index-TTS (25.3K星工业级零样本语音合成与声音克隆模型)",
+    "repo_url": "https://github.com/index-tts/index-tts",
+    "download_url": "https://github.com/index-tts/index-tts",
+    "x_source": "https://x.com/awe0_io/status/2044500000000000000",
+    "category": "AI 音频",
+    "keywords": [
+      "Index-TTS",
+      "25.3K Star",
+      "零样本语音合成",
+      "Zero-Shot TTS",
+      "声音克隆",
+      "几秒克隆声音",
+      "中英文语音合成",
+      "跨语言TTS",
+      "情感控制",
+      "开源语音模型",
+      "国产开源AI"
+    ],
+    "summary": "25.3K星工业级可控零样本语音合成模型（index-tts/index-tts），无需训练与微调，仅需几秒录音即可高保真克隆音色，支持中英文及跨语言合成与情感语气控制。",
+    "rating": 4.9,
+    "stars_snapshot": 25300,
+    "added_at": "2026-12-05"
+  },
+  {
+    "name": "agent-autoloop (Codex / Claude Code 后台自动接活调度中心)",
+    "repo_url": "https://github.com/KKKKhazix/agent-autoloop",
+    "download_url": "https://github.com/KKKKhazix/agent-autoloop",
+    "x_source": "https://x.com/Maxdkhye/status/2044600000000000000",
+    "category": "AI 编程",
+    "keywords": [
+      "agent-autoloop",
+      "KKKKhazix",
+      "Codex",
+      "Claude Code",
+      "后台自动接活",
+      "无人值守编程",
+      "Agent调度中心",
+      "任务队列",
+      "人机协同拍板",
+      "CLI Agent",
+      "开源工具"
+    ],
+    "summary": "为 Codex、Claude Code 等命令行 Agent 打造的后台任务调度中心（KKKKhazix/agent-autoloop），支持 AI 后台自动接任务并跟进到底，平时静默执行，遇到关键决策才发卡片请人工拍板。",
+    "rating": 4.9,
+    "stars_snapshot": null,
+    "added_at": "2026-12-05"
+  },
+  {
+    "name": "DamaiHelper (5.9K星可视化Web控制台多平台票务自动化框架)",
+    "repo_url": "https://github.com/search?q=DamaiHelper",
+    "download_url": "https://github.com/search?q=DamaiHelper",
+    "x_source": "https://x.com/yiyirats/status/2044400000000000000",
+    "category": "自动化与RPA",
+    "keywords": [
+      "DamaiHelper",
+      "5.9K Star",
+      "大麦",
+      "淘票票",
+      "缤玩岛",
+      "Web控制台",
+      "YOLO图像识别",
+      "CUDA加速",
+      "任务编排",
+      "Windows",
+      "macOS",
+      "Python自动化"
+    ],
+    "summary": "5.9K星多平台票务自动化学习与联调框架（DamaiHelper），自带可视化 Web 控制台与任务编排日志，集成 YOLO 图像识别与本机 CUDA 加速模块，支持 Windows 与 macOS。",
+    "rating": 4.6,
+    "stars_snapshot": 5900,
+    "added_at": "2026-12-05"
+  },
+  {
     "name": "nihaixia (倪海厦经方中医 AI Agent Skill)",
     "repo_url": "https://github.com/jangviktor-web/nihaixia",
     "download_url": "https://github.com/jangviktor-web/nihaixia/releases",
