@@ -194,5 +194,79 @@
     document.getElementById("sortBy").addEventListener("change", render);
     init();
   </script>
+
+<script>
+(function() {
+  const observer = new MutationObserver(() => {
+    const cards = document.querySelectorAll('[data-category], .card, .project-card');
+    if (cards.length > 0 && !window.__dynamicCatsInjected) {
+      window.__dynamicCatsInjected = true;
+      fetch('./projects.json?t=' + Date.now())
+        .then(r => r.json())
+        .then(projects => {
+          const counts = {};
+          projects.forEach(p => {
+            const c = (p.category || '未分类').trim();
+            counts[c] = (counts[c] || 0) + 1;
+          });
+          const sortedCats = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+          
+          // 查找现有的分类按钮容器
+          const filterContainers = Array.from(document.querySelectorAll('div, nav, section')).filter(el => {
+            const btns = el.querySelectorAll('button');
+            return btns.length >= 3 && Array.from(btns).some(b => b.textContent.includes('全部'));
+          });
+          
+          if (filterContainers.length > 0) {
+            const container = filterContainers[filterContainers.length - 1];
+            const sampleBtn = container.querySelector('button');
+            const baseClass = sampleBtn ? sampleBtn.className.replace(/active|selected|bg-indigo-600|bg-blue-600|text-white/g, '') : '';
+            
+            container.innerHTML = '';
+            
+            const makeBtn = (label, catValue, isAll = false) => {
+              const btn = document.createElement('button');
+              btn.className = sampleBtn ? sampleBtn.className : 'px-3 py-1.5 rounded-full text-sm font-medium border transition';
+              if (!isAll) {
+                btn.classList.remove('active', 'bg-blue-600', 'bg-indigo-600', 'text-white');
+              }
+              btn.textContent = label;
+              btn.dataset.cat = catValue;
+              btn.onclick = () => {
+                container.querySelectorAll('button').forEach(b => {
+                  b.classList.remove('active', 'bg-blue-600', 'bg-indigo-600', 'text-white');
+                  b.style.backgroundColor = '';
+                  b.style.color = '';
+                });
+                btn.classList.add('active');
+                btn.style.backgroundColor = '#2563eb';
+                btn.style.color = '#ffffff';
+                
+                // 触发卡片筛选
+                const allCards = document.querySelectorAll('article, .card, .project-card, [class*="card"]');
+                allCards.forEach(card => {
+                  if (isAll) {
+                    card.style.display = '';
+                  } else {
+                    const text = card.textContent || '';
+                    card.style.display = text.includes(catValue) ? '' : 'none';
+                  }
+                });
+              };
+              return btn;
+            };
+            
+            container.appendChild(makeBtn(`全部 (${projects.length})`, 'ALL', true));
+            sortedCats.forEach(([cat, count]) => {
+              container.appendChild(makeBtn(`${cat} (${count})`, cat, false));
+            });
+          }
+        });
+    }
+  });
+  observer.observe(document.body, { childList: true, subtree: true });
+})();
+</script>
+
 </body>
 </html>
