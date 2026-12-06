@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>X 开源项目收藏库</title>
+  <style>
+    :root {
+      --bg: #0f172a; --card: #1e293b; --border: #334155;
+      --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --tag-bg: #0f172a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.6; padding: 24px 16px;
+    }
+    .container { max-width: 1100px; margin: 0 auto; }
+    header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    h1 { font-size: 1.6rem; font-weight: 700; }
+    .stats { color: var(--muted); font-size: 0.9rem; }
+    .controls { display: grid; grid-template-columns: 1fr auto auto; gap: 12px; margin-bottom: 16px; }
+    @media (max-width: 640px) { .controls { grid-template-columns: 1fr; } }
+    input, select {
+      background: var(--card); color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 10px 14px; font-size: 0.95rem; outline: none;
+    }
+    input:focus, select:focus { border-color: var(--accent); }
+    .categories { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .cat-btn {
+      background: var(--card); color: var(--muted); border: 1px solid var(--border);
+      border-radius: 999px; padding: 6px 14px; font-size: 0.85rem; cursor: pointer; transition: 0.15s;
+    }
+    .cat-btn.active, .cat-btn:hover { background: var(--accent); color: #0f172a; border-color: var(--accent); font-weight: 600; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px; display: flex; flex-direction: column; gap: 12px;
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .card-title { font-size: 1.1rem; font-weight: 700; color: #fff; word-break: break-word; }
+    .badge {
+      font-size: 0.75rem; background: rgba(56, 189, 248, 0.15); color: var(--accent);
+      padding: 2px 8px; border-radius: 6px; white-space: nowrap;
+    }
+    .meta { display: flex; gap: 14px; font-size: 0.85rem; color: var(--muted); }
+    .summary { font-size: 0.92rem; color: #cbd5e1; flex: 1; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag {
+      font-size: 0.75rem; background: var(--tag-bg); color: var(--muted); border: 1px solid var(--border);
+      padding: 2px 8px; border-radius: 6px; cursor: pointer;
+    }
+    .tag:hover { border-color: var(--accent); color: var(--accent); }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 8px; border-top: 1px solid var(--border); }
+    .btn {
+      font-size: 0.82rem; text-decoration: none; padding: 6px 12px; border-radius: 6px;
+      border: 1px solid var(--border); color: var(--text); background: transparent; cursor: pointer;
+    }
+    .btn-primary { background: var(--accent); color: #0f172a; border-color: var(--accent); font-weight: 600; }
+    .btn:hover { opacity: 0.88; }
+    .empty { text-align: center; color: var(--muted); padding: 48px 0; grid-column: 1 / -1; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>X 开源项目收藏库</h1>
+      <div class="stats" id="stats">加载中...</div>
+    </header>
+
+    <div class="controls">
+      <input type="text" id="search" placeholder="搜索项目名、简介或多关键词（空格分隔，如：本地 视频）..." />
+      <select id="minRating">
+        <option value="0">全部评分</option>
+        <option value="4.5">⭐ 4.5 分及以上</option>
+        <option value="4">⭐ 4.0 分及以上</option>
+        <option value="3.5">⭐ 3.5 分及以上</option>
+      </select>
+      <select id="sortBy">
+        <option value="added">最新收录</option>
+        <option value="rating">评分最高</option>
+        <option value="stars">Star 最多</option>
+      </select>
+    </div>
+
+    <div class="categories" id="categories"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+
+  <script>
+    let allProjects = [];
+    let currentCategory = "全部";
+
+    const esc = (s) => String(s ?? "").replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+
+    async function init() {
+      const res = await fetch(`./projects.json?t=${Date.now()}`);
+      allProjects = await res.json();
+      renderCategories();
+      render();
+    }
+
+    function renderCategories() {
+      const cats = ["全部", ...new Set(allProjects.map(p => p.category || "未分类"))];
+      const el = document.getElementById("categories");
+      el.innerHTML = cats.map(c =>
+        `<button class="cat-btn ${c === currentCategory ? 'active' : ''}" onclick="setCategory('${esc(c)}')">${esc(c)}</button>`
+      ).join("");
+    }
+
+    window.setCategory = (cat) => {
+      currentCategory = cat;
+      renderCategories();
+      render();
+    };
+
+    window.searchTag = (tag) => {
+      const input = document.getElementById("search");
+      input.value = tag;
+      render();
+    };
+
+    window.copyCmd = (btn, text) => {
+      navigator.clipboard.writeText(text);
+      const old = btn.textContent;
+      btn.textContent = "已复制!";
+      setTimeout(() => btn.textContent = old, 1200);
+    };
+
+    function render() {
+      const terms = document.getElementById("search").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      const minRating = parseFloat(document.getElementById("minRating").value);
+      const sortBy = document.getElementById("sortBy").value;
+
+      let list = allProjects.filter(p => {
+        if (currentCategory !== "全部" && (p.category || "未分类") !== currentCategory) return false;
+        if ((p.rating || 0) < minRating) return false;
+        if (terms.length > 0) {
+          const haystack = [p.name, p.summary, p.category, ...(p.keywords || [])].join(" ").toLowerCase();
+          if (!terms.every(t => haystack.includes(t))) return false;
+        }
+        return true;
+      });
+
+      list.sort((a, b) => {
+        if (sortBy === "rating") return (b.rating || 0) - (a.rating || 0);
+        if (sortBy === "stars") return (b.stars_snapshot || 0) - (a.stars_snapshot || 0);
+        return (b.added_at || "").localeCompare(a.added_at || "");
+      });
+
+      document.getElementById("stats").textContent = `显示 ${list.length} / 共 ${allProjects.length} 个项目`;
+
+      const grid = document.getElementById("grid");
+      if (!list.length) {
+        grid.innerHTML = `<div class="empty">没有匹配的项目，换个关键词或放宽筛选条件试试。</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(p => {
+        const stars = typeof p.stars_snapshot === "number" ? `★ ${p.stars_snapshot.toLocaleString()}` : "★ -";
+        const tagsHtml = (p.keywords || []).map(k => `<span class="tag" onclick="searchTag('${esc(k)}')">#${esc(k)}</span>`).join("");
+
+        let dlBtn = "";
+        if (p.download_url && p.download_url.startsWith("http")) {
+          dlBtn = `<a class="btn" href="${esc(p.download_url)}" target="_blank" rel="noopener">下载 / Release</a>`;
+        } else if (p.download_url && p.download_url !== "待补充") {
+          dlBtn = `<button class="btn" onclick="copyCmd(this, '${esc(p.download_url)}')">复制安装命令</button>`;
+        }
+
+        const repoBtn = p.repo_url && p.repo_url.startsWith("http")
+          ? `<a class="btn btn-primary" href="${esc(p.repo_url)}" target="_blank" rel="noopener">项目主页</a>` : "";
+        const xBtn = p.x_source && p.x_source.startsWith("http")
+          ? `<a class="btn" href="${esc(p.x_source)}" target="_blank" rel="noopener">X 原帖</a>` : "";
+
+        return `
+          <div class="card">
+            <div class="card-top">
+              <div class="card-title">${esc(p.name)}</div>
+              <span class="badge">${esc(p.category || "未分类")}</span>
+            </div>
+            <div class="meta">
+              <span>⭐ ${esc(p.rating ?? "-")}</span>
+              <span>${stars}</span>
+              <span>${esc(p.added_at || "")}</span>
+            </div>
+            <div class="summary">${esc(p.summary)}</div>
+            <div class="tags">${tagsHtml}</div>
+            <div class="actions">${repoBtn}${dlBtn}${xBtn}</div>
+          </div>`;
+      }).join("");
+    }
+
+    document.getElementById("search").addEventListener("input", render);
+    document.getElementById("minRating").addEventListener("change", render);
+    document.getElementById("sortBy").addEventListener("change", render);
+    init();
+  </script>
+</body>
+</html>

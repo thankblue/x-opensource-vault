@@ -1,0 +1,37 @@
+name: Auto Update Projects Metadata
+
+on:
+  schedule:
+    - cron: "0 0 * * 0"
+  push:
+    paths:
+      - "projects.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run update script
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_projects.py
+
+      - name: Commit and push changes
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add projects.json README.md
+          git diff --staged --quiet || git commit -m "chore: auto-update stars, releases & README"
+          git push

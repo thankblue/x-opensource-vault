@@ -1,0 +1,114 @@
+[
+  {
+    "name": "rea-video",
+    "repo_url": "待展开原帖补充",
+    "download_url": "待补充",
+    "x_source": "https://x.com/ggboy16888/status/2129236858857234546",
+    "category": "AI 视频",
+    "keywords": [
+      "视频逆向", "视频拆解", "VIDEO.md", "分镜分析", "实拍识别",
+      "AI视频检测", "视频复刻", "Claude Code", "Codex", "Agent工具",
+      "Python", "视频工作流"
+    ],
+    "summary": "视频逆向工程工具，AI 逐镜头拆解画面是实拍、AI 生成还是代码渲染，输出开放格式 VIDEO.md 供 Agent 复刻。",
+    "rating": 4.5,
+    "stars_snapshot": 16000,
+    "added_at": "2026-12-05"
+  },
+  {
+    "name": "gemini-cli",
+    "repo_url": "https://github.com/google-gemini/gemini-cli",
+    "download_url": "https://github.com/google-gemini/gemini-cli/releases",
+    "x_source": "https://x.com/lwssfxhj/status/2129103396351463689",
+    "category": "AI 编程",
+    "keywords": [
+      "Gemini", "Google官方", "CLI", "终端工具", "命令行",
+      "AI编程", "Coding Agent", "代码助手", "自动修Bug", "开源Agent",
+      "开发效率"
+    ],
+    "summary": "Google 官方开源的终端 AI Agent，将 Gemini 能力直接集成到命令行开发流中，辅助写代码、查 Bug 和自动化任务。",
+    "rating": 5.0,
+    "stars_snapshot": 109200,
+    "added_at": "2026-12-05"
+  },
+  {
+    "name": "web-artifacts-builder",
+    "repo_url": "https://github.com/anthropics/skills",
+    "download_url": "npx skills add https://github.com/anthropics/skills --skill web-artifacts-builder",
+    "x_source": "https://x.com/liambraus/status/2126320834591457604",
+    "category": "AI 编程",
+    "keywords": [
+      "前端开发", "Web应用", "UI生成", "交互式界面", "去AI味",
+      "Anthropic", "Claude", "Skill", "Artifacts", "单文件应用",
+      "组件构建", "原型设计"
+    ],
+    "summary": "Anthropic 官方开源技能，用真实组件构建可点击/拖拽的完整单文件 Web 应用，告别千篇一律的「假应用」。",
+    "rating": 4.8,
+    "stars_snapshot": 199000,
+    "added_at": "2026-12-05"
+  },
+  {
+    "name": "Obsidian CEO 个人及官方工具包（8仓库合集）",
+    "repo_url": "https://github.com/kepano/kepano-obsidian",
+    "download_url": "https://github.com/obsidianmd/obsidian-skills",
+    "x_source": "https://x.com/kevindatas/status/2125957509772890306",
+    "category": "效率与笔记",
+    "keywords": [
+      "Obsidian", "知识管理", "PKM", "第二大脑", "笔记软件",
+      "Claude Code", "obsidian-skills", "Minimal主题", "Web Clipper", "网页剪藏",
+      "JSON Canvas", "Notion迁移", "文件夹结构"
+    ],
+    "summary": "含 kepano-obsidian 知识库模板、Claude 联动技能 obsidian-skills、Minimal 主题、网页剪藏及迁移工具等 8 个核心仓库。",
+    "rating": 4.5,
+    "stars_snapshot": 80000,
+    "added_at": "2026-12-05"
+  },
+  {
+    "name": "Sulphur-3",
+    "repo_url": "https://huggingface.co/SulphurAI/Sulphur-3",
+    "download_url": "https://huggingface.co/SulphurAI/Sulphur-3/tree/main",
+    "x_source": "https://x.com/NFT_Chen/status/2125702313058971882",
+    "category": "AI 模型",
+    "keywords": [
+      "视频生成", "AI视频", "MiniMax H3", "全量微调", "Full Fine-Tuning",
+      "底模", "无审查", "人体解剖", "防崩坏", "本地部署",
+      "safetensors", "11GB显存", "开源视频模型"
+    ],
+    "summary": "基于 40GB MiniMax H3 全量微调的视频底模（压缩至 11.43GB），重点补齐动态人体结构细节，解决大幅度动作崩坏问题。",
+    "rating": 4.5,
+    "stars_snapshot": null,
+    "added_at": "2026-12-05"
+  },
+  {
+    "name": "VoiceStudio",
+    "repo_url": "https://github.com/debpalash/VoiceStudio",
+    "download_url": "https://github.com/debpalash/VoiceStudio/releases",
+    "x_source": "https://x.com/SantiTorAI/status/2121748035101426171",
+    "category": "AI 音频",
+    "keywords": [
+      "声音克隆", "Voice Cloning", "视频配音", "语音转录", "STT",
+      "TTS", "多语言", "646种语言", "本地运行", "离线免费",
+      "音频工具", "配音神器", "隐私安全"
+    ],
+    "summary": "完全免费且纯本地运行的音频全能工具，支持声音克隆、视频配音以及高达 646 种语言的语音转录。",
+    "rating": 4.5,
+    "stars_snapshot": 57000,
+    "added_at": "2026-12-05"
+  },
+  {
+    "name": "FreeToken-Bots (Muse Token永动机)",
+    "repo_url": "https://github.com/limin112/min-skill/tree/main/skills/FreeToken-Bots",
+    "download_url": "https://github.com/limin112/min-skill",
+    "x_source": "https://x.com/Lonely__MH/status/1976268393822101504",
+    "category": "AI 工具",
+    "keywords": [
+      "免费Token", "白嫖API", "OpenRouter", "Muse", "pi agent",
+      "动态切换模型", "免费大模型", "API聚合", "Skill", "Agent配置",
+      "省钱工具", "自动捕获免费模型"
+    ],
+    "summary": "配合 Muse 和 pi agent 使用的开源技能，自动捕获并动态接入 OpenRouter 最新免费旗舰模型，实现免费额度自动续杯。",
+    "rating": 4.2,
+    "stars_snapshot": null,
+    "added_at": "2026-12-05"
+  }
+]
