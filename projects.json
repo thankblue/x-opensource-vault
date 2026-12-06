@@ -1,5 +1,32 @@
 [
   {
+    "name": "nihaixia (倪海厦经方中医 AI Agent Skill)",
+    "repo_url": "https://github.com/jangviktor-web/nihaixia",
+    "download_url": "https://github.com/jangviktor-web/nihaixia/releases",
+    "x_source": "https://x.com/youyuy88/status/2056411029228441721",
+    "category": "垂类知识与 Skill",
+    "keywords": [
+      "nihaixia",
+      "倪海厦",
+      "中医AI",
+      "经方中医",
+      "伤寒论",
+      "金匮要略",
+      "黄帝内经",
+      "六经辨证",
+      "Agent Skill",
+      "Claude Code",
+      "知识蒸馏",
+      "木兰开源协议",
+      "天纪命理",
+      "垂类知识库"
+    ],
+    "summary": "2K星开源垂类 Agent Skill（jangviktor-web/nihaixia，木兰协议），将倪海厦 129 条伤寒论、23 篇金匮、71 篇内经、345 种本草及 849 个真实医案精萃注入 AI，支持用海厦视角做六经辨证与经方参考。",
+    "rating": 4.8,
+    "stars_snapshot": 2000,
+    "added_at": "2026-12-05"
+  },
+  {
     "name": "OpenFilm (HTML+CSS 视频制作与时间线编辑 Agent)",
     "repo_url": "https://github.com/openfilm/openfilm",
     "download_url": "https://github.com/openfilm/openfilm/releases",
