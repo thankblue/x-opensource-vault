@@ -1,5 +1,29 @@
 [
   {
+    "name": "knoic/ComfyUI-MiniMaxH3-PrefixStream (234星 MiniMax H3 前缀KV缓存与流式长视频无限接力节点)",
+    "repo_url": "https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream",
+    "download_url": "https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream",
+    "x_source": "https://x.com/PixelAigc/status/2129963818218557735",
+    "category": "AI 视频",
+    "keywords": [
+      "ComfyUI-MiniMaxH3-PrefixStream",
+      "knoic",
+      "MiniMax H3",
+      "Prefix KV Caching",
+      "前缀KV缓存",
+      "流式长视频",
+      "无限接力",
+      "突破15秒限制",
+      "ComfyUI节点",
+      "长视频生成",
+      "AI视频工作流"
+    ],
+    "summary": "234星 MiniMax H3 高性能前缀 KV Caching 与流式长视频 ComfyUI 节点套件（knoic/ComfyUI-MiniMaxH3-PrefixStream），突破单次 15 秒生成上限，让 MiniMax H3 实现平滑无接缝的流式长视频“无限接力”。",
+    "rating": 4.9,
+    "stars_snapshot": 234,
+    "added_at": "2026-12-07"
+  },
+  {
     "name": "LucianoCirino/h3-side-by-side-chain (MiniMax H3 上下同框临摹画布视频换主角工作流)",
     "repo_url": "https://github.com/LucianoCirino/h3-side-by-side-chain",
     "download_url": "https://github.com/LucianoCirino/h3-side-by-side-chain",
