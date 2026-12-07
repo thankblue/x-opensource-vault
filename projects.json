@@ -1,5 +1,235 @@
 [
   {
+    "name": "HyperFrames (HeyGen开源网页直接变成视频引擎)",
+    "repo_url": "https://github.com/heygen-com/hyperframes",
+    "download_url": "https://github.com/heygen-com/hyperframes",
+    "x_source": "https://x.com/CoderDaMing/status/2129492592379453764",
+    "category": "AI 视频",
+    "keywords": [
+      "HyperFrames",
+      "HeyGen开源",
+      "网页转视频",
+      "HTML转视频",
+      "动态视频渲染",
+      "开源视频引擎"
+    ],
+    "summary": "HeyGen 开源的网页视频化引擎（heygen-com/hyperframes），可将网页界面与动态元素直接渲染转化为高质量视频。",
+    "rating": 4.8,
+    "stars_snapshot": null,
+    "added_at": "2026-12-06"
+  },
+  {
+    "name": "Remotion (像搭 React 网站一样编程做视频的开源框架)",
+    "repo_url": "https://github.com/remotion-dev/remotion",
+    "download_url": "https://github.com/remotion-dev/remotion",
+    "x_source": "https://x.com/CoderDaMing/status/2129492592379453764",
+    "category": "AI 视频",
+    "keywords": [
+      "Remotion",
+      "React做视频",
+      "编程视频",
+      "程序化视频生成",
+      "前端动画视频",
+      "MP4渲染",
+      "AI视频剪辑"
+    ],
+    "summary": "现象级开源 React 视频创作框架（remotion-dev/remotion），可用前端组件与数据驱动批量程序化渲染高帧率 MP4 视频。",
+    "rating": 5.0,
+    "stars_snapshot": null,
+    "added_at": "2026-12-06"
+  },
+  {
+    "name": "Three.js (浏览器 WebGL / WebGPU 3D 渲染标准引擎)",
+    "repo_url": "https://github.com/mrdoob/three.js",
+    "download_url": "https://github.com/mrdoob/three.js",
+    "x_source": "https://x.com/CoderDaMing/status/2129492592379453764",
+    "category": "3D 与图形学",
+    "keywords": [
+      "Three.js",
+      "WebGL",
+      "WebGPU",
+      "浏览器3D",
+      "3D动画",
+      "前端3D引擎",
+      "交互式3D"
+    ],
+    "summary": "Web 端 3D 图形与交互动画事实标准开源库（mrdoob/three.js），可在任意浏览器标签页中直接运行高性能 3D 场景与特效。",
+    "rating": 5.0,
+    "stars_snapshot": null,
+    "added_at": "2026-12-06"
+  },
+  {
+    "name": "Blender MCP (让 Claude 在 Blender 里直接搭建 3D 场景)",
+    "repo_url": "https://github.com/ahujasid/mcp-for-blender",
+    "download_url": "https://github.com/ahujasid/mcp-for-blender",
+    "x_source": "https://x.com/CoderDaMing/status/2129492592379453764",
+    "category": "3D 与图形学",
+    "keywords": [
+      "Blender MCP",
+      "mcp-for-blender",
+      "Claude控制Blender",
+      "MCP协议",
+      "AI 3D建模",
+      "自动搭建场景"
+    ],
+    "summary": "通过 MCP 协议连接 Claude 与 Blender 的开源桥梁（ahujasid/mcp-for-blender），让 AI 直接在 Blender 里创建模型、设置材质与灯光并搭建完整 3D 场景。",
+    "rating": 4.9,
+    "stars_snapshot": null,
+    "added_at": "2026-12-06"
+  },
+  {
+    "name": "OpenScreen (把普通录屏剪出商业广告片质感的开源工具)",
+    "repo_url": "https://github.com/getopenscreen/openscreen",
+    "download_url": "https://github.com/getopenscreen/openscreen",
+    "x_source": "https://x.com/CoderDaMing/status/2129492592379453764",
+    "category": "AI 视频",
+    "keywords": [
+      "OpenScreen",
+      "Screen Studio平替",
+      "录屏美化",
+      "自动缩放聚焦",
+      "产品演示视频",
+      "广告片质感录屏"
+    ],
+    "summary": "开源产品演示录屏与自动运镜美化工具（getopenscreen/openscreen），自动平滑放大鼠标焦点与交互动作，让普通录屏秒变高级产品广告片。",
+    "rating": 4.8,
+    "stars_snapshot": null,
+    "added_at": "2026-12-06"
+  },
+  {
+    "name": "anidoodle (会自己逐笔绘制的动态手绘涂鸦引擎)",
+    "repo_url": "https://github.com/alexgreensh/anidoodle",
+    "download_url": "https://github.com/alexgreensh/anidoodle",
+    "x_source": "https://x.com/CoderDaMing/status/2129492592379453764",
+    "category": "网页设计与动效",
+    "keywords": [
+      "anidoodle",
+      "手绘动画",
+      "涂鸦动画",
+      "路径描边动效",
+      "SVG动画",
+      "草图动画"
+    ],
+    "summary": "开源手绘路径动画库（alexgreensh/anidoodle），可将草图与矢量图形转化为自然流畅的逐笔手绘绘制动画。",
+    "rating": 4.6,
+    "stars_snapshot": null,
+    "added_at": "2026-12-06"
+  },
+  {
+    "name": "unslop (把 AI 生成的同质化界面改造成真正高级设计)",
+    "repo_url": "https://github.com/heydamir/unslop",
+    "download_url": "https://github.com/heydamir/unslop",
+    "x_source": "https://x.com/CoderDaMing/status/2129492592379453764",
+    "category": "网页设计与动效",
+    "keywords": [
+      "unslop",
+      "消除AI味",
+      "AI Slop",
+      "前端设计优化",
+      "UI重塑",
+      "AI写前端审美"
+    ],
+    "summary": "专门消除“AI 味”前端模板感的开源设计重构工具（heydamir/unslop），将千篇一律的 AI 生成界面打磨为真正考究的产品级设计。",
+    "rating": 4.7,
+    "stars_snapshot": null,
+    "added_at": "2026-12-06"
+  },
+  {
+    "name": "Open Design (AI 驱动的开源免费设计工作室)",
+    "repo_url": "https://github.com/nexu-io/open-design",
+    "download_url": "https://github.com/nexu-io/open-design",
+    "x_source": "https://x.com/CoderDaMing/status/2129492592379453764",
+    "category": "设计与图文",
+    "keywords": [
+      "Open Design",
+      "nexu-io",
+      "AI设计工作室",
+      "开源设计工具",
+      "智能排版",
+      "Figma平替"
+    ],
+    "summary": "AI 运营的开源免费设计工作室（nexu-io/open-design），提供可扩展的智能视觉与界面设计工作流。",
+    "rating": 4.7,
+    "stars_snapshot": null,
+    "added_at": "2026-12-06"
+  },
+  {
+    "name": "FFmpeg Skill (让 AI 智能体替你编写命令自动剪视频)",
+    "repo_url": "https://github.com/kajisho5/ffmpeg-skill",
+    "download_url": "https://github.com/kajisho5/ffmpeg-skill",
+    "x_source": "https://x.com/CoderDaMing/status/2129492592379453764",
+    "category": "AI 视频",
+    "keywords": [
+      "FFmpeg Skill",
+      "kajisho5",
+      "Agent剪视频",
+      "Claude Code Skill",
+      "自动化视频剪辑",
+      "FFmpeg命令"
+    ],
+    "summary": "专为 Coding Agent 封装的 FFmpeg 技能包（kajisho5/ffmpeg-skill），让智能体自动编写并执行复杂的视频裁剪、拼接、滤镜与转码命令。",
+    "rating": 4.8,
+    "stars_snapshot": null,
+    "added_at": "2026-12-06"
+  },
+  {
+    "name": "Impeccable (Paul Bakaus 开源专业级前端与动效打磨 Skill)",
+    "repo_url": "https://github.com/pbakaus/impeccable",
+    "download_url": "https://github.com/pbakaus/impeccable",
+    "x_source": "https://x.com/CoderDaMing/status/2129492592379453764",
+    "category": "网页设计与动效",
+    "keywords": [
+      "Impeccable",
+      "pbakaus",
+      "Paul Bakaus",
+      "专业UI出品",
+      "前端打磨Skill",
+      "交互细节规范"
+    ],
+    "summary": "由 Paul Bakaus 开源的高标准前端与视觉打磨 Skill（pbakaus/impeccable），规范 AI 编程时的排版、间距与动效细节，让每一帧都像专业出品。",
+    "rating": 4.8,
+    "stars_snapshot": null,
+    "added_at": "2026-12-06"
+  },
+  {
+    "name": "Taste Skill (给 AI 智能体装上高审美品味的 Skill)",
+    "repo_url": "https://github.com/Leonxlnx/taste-skill",
+    "download_url": "https://github.com/Leonxlnx/taste-skill",
+    "x_source": "https://x.com/CoderDaMing/status/2129492592379453764",
+    "category": "网页设计与动效",
+    "keywords": [
+      "Taste Skill",
+      "Leonxlnx",
+      "AI审美",
+      "UI设计品味",
+      "Agent Skill",
+      "前端美学规范"
+    ],
+    "summary": "为 AI 编程助手注入系统化 UI/UX 审美判断规则的开源 Skill（Leonxlnx/taste-skill），显著提升 AI 生成界面的视觉高级感。",
+    "rating": 4.7,
+    "stars_snapshot": null,
+    "added_at": "2026-12-06"
+  },
+  {
+    "name": "Hallmark (Nutlope 开源打造“有人味”的界面设计库)",
+    "repo_url": "https://github.com/Nutlope/hallmark",
+    "download_url": "https://github.com/Nutlope/hallmark",
+    "x_source": "https://x.com/CoderDaMing/status/2129492592379453764",
+    "category": "网页设计与动效",
+    "keywords": [
+      "Hallmark",
+      "Nutlope",
+      "有人味的设计",
+      "UI设计系统",
+      "前端组件",
+      "AI应用设计"
+    ],
+    "summary": "知名开源作者 Nutlope 开源的人性化设计规范与组件库（Nutlope/hallmark），帮助 AI 生成的应用摆脱冰冷模板感，呈现温暖细腻的品牌质感。",
+    "rating": 4.7,
+    "stars_snapshot": null,
+    "added_at": "2026-12-06"
+  },
+  {
     "name": "EL4CTEO/blender-skills (4K星 Blender 5.3 专业全流程 3D 制作 Agent Skills)",
     "repo_url": "https://github.com/EL4CTEO/blender-skills",
     "download_url": "https://github.com/EL4CTEO/blender-skills",
