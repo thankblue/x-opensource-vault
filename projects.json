@@ -1,5 +1,29 @@
 [
   {
+    "name": "Shaelz/codebase-visualize-skill (Codex / Claude Code 交互式代码库可视化地图 Skill)",
+    "repo_url": "https://github.com/Shaelz/codebase-visualize-skill",
+    "download_url": "https://github.com/Shaelz/codebase-visualize-skill",
+    "x_source": "https://x.com/wfg8888/status/2129638753597816915",
+    "category": "开发者工具",
+    "keywords": [
+      "codebase-visualize-skill",
+      "Shaelz",
+      "代码库可视化",
+      "交互式HTML地图",
+      "Vibe Coding",
+      "Codex Skill",
+      "Claude Code Skill",
+      "项目架构图",
+      "模块依赖可视化",
+      "接手老项目",
+      "Agent Skill"
+    ],
+    "summary": "专为 Vibe Coding 与快速熟悉大型项目打造的开源 Skill（Shaelz/codebase-visualize-skill），让 Codex 与 Claude Code 将整个代码仓库扫描并生成结构化 JSON 图谱与交互式 HTML 架构地图。",
+    "rating": 4.8,
+    "stars_snapshot": null,
+    "added_at": "2026-12-07"
+  },
+  {
     "name": "lukasz-madon/awesome-remote-job (52K星全球远程招聘平台与远程办公资源库)",
     "repo_url": "https://github.com/lukasz-madon/awesome-remote-job",
     "download_url": "https://github.com/lukasz-madon/awesome-remote-job",
