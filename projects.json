@@ -1,5 +1,32 @@
 [
   {
+    "name": "EL4CTEO/blender-skills (4K星 Blender 5.3 专业全流程 3D 制作 Agent Skills)",
+    "repo_url": "https://github.com/EL4CTEO/blender-skills",
+    "download_url": "https://github.com/EL4CTEO/blender-skills",
+    "x_source": "https://x.com/awe0_io/status/2129550949786263625",
+    "category": "3D 与图形学",
+    "keywords": [
+      "blender-skills",
+      "EL4CTEO",
+      "Blender 5.3",
+      "4K Star",
+      "3D建模Skill",
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "Cursor",
+      "PBR材质",
+      "骨骼绑定",
+      "3D游戏资产",
+      "三维渲染",
+      "Agent Skill"
+    ],
+    "summary": "4K星开源 Blender 5.3 全流程 3D 制作 Agent Skills（EL4CTEO/blender-skills），可直接装入 Claude Code、Codex、Gemini CLI 与 Cursor，覆盖三维建模、材质纹理、UV、骨骼绑定、动画、渲染及模型导出。",
+    "rating": 4.9,
+    "stars_snapshot": 4000,
+    "added_at": "2026-12-06"
+  },
+  {
     "name": "Manim (97.1K星 3Blue1Brown 同款 Python 数学与科普动画引擎)",
     "repo_url": "https://github.com/3b1b/manim",
     "download_url": "https://github.com/3b1b/manim",
