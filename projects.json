@@ -1,5 +1,30 @@
 [
   {
+    "name": "lukasz-madon/awesome-remote-job (52K星全球远程招聘平台与远程办公资源库)",
+    "repo_url": "https://github.com/lukasz-madon/awesome-remote-job",
+    "download_url": "https://github.com/lukasz-madon/awesome-remote-job",
+    "x_source": "https://x.com/GaoShanZkk/status/2129805668366598518",
+    "category": "远程工作与职业资源",
+    "keywords": [
+      "awesome-remote-job",
+      "lukasz-madon",
+      "52K Star",
+      "远程工作",
+      "Remote Job",
+      "全球远程招聘",
+      "赚美元",
+      "自由职业",
+      "数字游民",
+      "远程办公公司",
+      "海外远程",
+      "职业资源清单"
+    ],
+    "summary": "52K星全球远程工作与资源权威开源清单（lukasz-madon/awesome-remote-job），汇总全球远程招聘平台、支持全远程办公的公司名录、自由职业机会与远程协作工具。",
+    "rating": 4.9,
+    "stars_snapshot": 52000,
+    "added_at": "2026-12-07"
+  },
+  {
     "name": "HyperFrames (HeyGen开源网页直接变成视频引擎)",
     "repo_url": "https://github.com/heygen-com/hyperframes",
     "download_url": "https://github.com/heygen-com/hyperframes",
