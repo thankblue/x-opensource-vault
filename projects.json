@@ -1,5 +1,31 @@
 [
   {
+    "name": "andrewyng/openworker (21K星吴恩达开源通用桌面 AI Agent & Harness SDK)",
+    "repo_url": "https://github.com/andrewyng/openworker",
+    "download_url": "https://github.com/andrewyng/openworker",
+    "x_source": "https://x.com/GaoShanZkk/status/2129769445484818712",
+    "category": "AI Agent 框架",
+    "keywords": [
+      "OpenWorker",
+      "andrewyng",
+      "吴恩达",
+      "21K Star",
+      "Harness SDK",
+      "Rust SDK",
+      "TypeScript SDK",
+      "本地桌面Agent",
+      "多Agent协作",
+      "权限审批",
+      "MCP扩展",
+      "Ollama本地模型",
+      "MIT开源"
+    ],
+    "summary": "21K星吴恩达团队开源的桌面级通用 AI Agent 与底层 Harness SDK（andrewyng/openworker，MIT协议），支持 macOS/Windows 本地文件整理、报告与网页生成、定时任务及 MCP 扩展，提供 Rust 和 TypeScript SDK 封装执行循环、权限控制与多 Agent 协作。",
+    "rating": 5.0,
+    "stars_snapshot": 21000,
+    "added_at": "2026-12-07"
+  },
+  {
     "name": "ddalcu/mlx-serve (2.8K星苹果 MLX 原生全能本地 AI 工作站 & API 服务器)",
     "repo_url": "https://github.com/ddalcu/mlx-serve",
     "download_url": "https://github.com/ddalcu/mlx-serve/releases",
