@@ -1,5 +1,31 @@
 [
   {
+    "name": "LucianoCirino/h3-side-by-side-chain (MiniMax H3 上下同框临摹画布视频换主角工作流)",
+    "repo_url": "https://github.com/LucianoCirino/h3-side-by-side-chain",
+    "download_url": "https://github.com/LucianoCirino/h3-side-by-side-chain",
+    "x_source": "https://x.com/superfang119/status/2129854517302948150",
+    "category": "AI 视频",
+    "keywords": [
+      "h3-side-by-side-chain",
+      "LucianoCirino",
+      "MiniMax H3",
+      "ComfyUI工作流",
+      "视频换主角",
+      "无需抠图",
+      "免训LoRA",
+      "潜空间22帧接力",
+      "无限续写视频",
+      "16G显存",
+      "INT8量化",
+      "6步加速采样",
+      "Geiru Context"
+    ],
+    "summary": "无需抠图与训练角色 LoRA 的 MiniMax H3 视频整段换主角 ComfyUI 工作流套件（LucianoCirino/h3-side-by-side-chain），采用上下同框临摹画布与真潜空间 22 帧接力，支持 12G–16G 消费级显卡 6 步加速采样无限续写长视频且段间无跳色。",
+    "rating": 4.9,
+    "stars_snapshot": 61,
+    "added_at": "2026-12-07"
+  },
+  {
     "name": "andrewyng/openworker (21K星吴恩达开源通用桌面 AI Agent & Harness SDK)",
     "repo_url": "https://github.com/andrewyng/openworker",
     "download_url": "https://github.com/andrewyng/openworker",
