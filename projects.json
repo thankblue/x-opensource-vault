@@ -1,5 +1,31 @@
 [
   {
+    "name": "ddalcu/mlx-serve (2.8K星苹果 MLX 原生全能本地 AI 工作站 & API 服务器)",
+    "repo_url": "https://github.com/ddalcu/mlx-serve",
+    "download_url": "https://github.com/ddalcu/mlx-serve/releases",
+    "x_source": "https://x.com/wfg8888/status/2129587919300309206",
+    "category": "AI 推理引擎",
+    "keywords": [
+      "mlx-serve",
+      "ddalcu",
+      "Apple MLX",
+      "Mac本地AI",
+      "2.8K Star",
+      "OpenAI兼容API",
+      "Anthropic兼容API",
+      "Ollama兼容",
+      "无需Python",
+      "离线生图生视频",
+      "本地生成音乐语音",
+      "Qwen3.8-Flash-Next",
+      "MIT开源"
+    ],
+    "summary": "2.8K星基于苹果 MLX 框架打造的原生本地 AI 工作站与推理服务器（ddalcu/mlx-serve，MIT协议），无需 Python 与账号即可纯离线运行聊天、编程、生图、视频、音乐、语音与 3D 模型，并兼容 OpenAI、Anthropic 与 Ollama API。",
+    "rating": 5.0,
+    "stars_snapshot": 2800,
+    "added_at": "2026-12-07"
+  },
+  {
     "name": "Shaelz/codebase-visualize-skill (Codex / Claude Code 交互式代码库可视化地图 Skill)",
     "repo_url": "https://github.com/Shaelz/codebase-visualize-skill",
     "download_url": "https://github.com/Shaelz/codebase-visualize-skill",
