@@ -1,5 +1,31 @@
 [
   {
+    "name": "weightspacelabs/theta (首个直接读取与改写神经网络权重的基础模型 200M/1B/3B)",
+    "repo_url": "https://github.com/weightspacelabs/theta",
+    "download_url": "https://huggingface.co/collections/weightspacelabs/theta",
+    "x_source": "https://x.com/NFT_Chen/status/2130429334716555755",
+    "category": "AI 图像与模型",
+    "keywords": [
+      "Theta",
+      "weightspacelabs",
+      "Weight Space Learning",
+      "权重空间学习",
+      "神经网络权重基础模型",
+      "200M",
+      "1B",
+      "3B",
+      "潜空间权重精炼",
+      "模型向量检索",
+      "模型融合",
+      "Hugging Face 5万模型",
+      "免从零训练"
+    ],
+    "summary": "Weight Space Labs 开源的人类首个神经网络权重基础模型（weightspacelabs/theta，提供 200M/1B/3B 权重），基于 Hugging Face 5 万个模型（2345 种架构、1700 亿权重 Token）训练，可将任意神经网络编码为潜空间向量进行检索、融合、10步权重精炼与潜空间优化。",
+    "rating": 5.0,
+    "stars_snapshot": null,
+    "added_at": "2026-12-09"
+  },
+  {
     "name": "QwinkleTee/fastsh (Windows 原生 Rust 单文件 AI Agent 命令提速 38 倍与上下文压缩器)",
     "repo_url": "https://github.com/QwinkleTee/fastsh",
     "download_url": "https://github.com/QwinkleTee/fastsh/releases",
