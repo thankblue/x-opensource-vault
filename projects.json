@@ -1,5 +1,33 @@
 [
   {
+    "name": "QwinkleTee/fastsh (Windows 原生 Rust 单文件 AI Agent 命令提速 38 倍与上下文压缩器)",
+    "repo_url": "https://github.com/QwinkleTee/fastsh",
+    "download_url": "https://github.com/QwinkleTee/fastsh/releases",
+    "x_source": "https://x.com/DLDX028/status/2130125167573758269",
+    "category": "开发者工具",
+    "keywords": [
+      "fastsh",
+      "QwinkleTee",
+      "Rust单文件",
+      "PowerShell替代",
+      "Windows终端加速",
+      "AI Agent提速38倍",
+      "省Token",
+      "上下文压缩",
+      "Antigravity",
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Windsurf",
+      "MCP",
+      "MIT开源"
+    ],
+    "summary": "免费 MIT 开源的单文件 Rust 工具（QwinkleTee/fastsh），用单个 .exe 替代 Windows PowerShell，内置 50+ 常驻内存命令与 150ms 子进程防卡死机制，支持 10–15 条命令并行及 <8.8KB 网页日志压缩，最高为 Antigravity、Claude Code、Codex 与 Cursor 提速 38 倍并省下 48% 额度消耗。",
+    "rating": 4.9,
+    "stars_snapshot": null,
+    "added_at": "2026-12-08"
+  },
+  {
     "name": "shengshu-ai/Vidu-S3 (539星生数科技开源实时交互数字人与1080p实时视频编辑引擎)",
     "repo_url": "https://github.com/shengshu-ai/Vidu-S3",
     "download_url": "https://huggingface.co/GensPI/Vidu-S3",
