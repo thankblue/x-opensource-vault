@@ -1,5 +1,32 @@
 [
   {
+    "name": "xlite-dev/LeetCUDA (12K星现代 CUDA 实战教程、200+ Kernel 刷题库与 600 页开源书籍)",
+    "repo_url": "https://github.com/xlite-dev/LeetCUDA",
+    "download_url": "https://leetcuda.io",
+    "x_source": "https://x.com/Chenfacai0/status/2130307157874852231",
+    "category": "AI 推理引擎",
+    "keywords": [
+      "LeetCUDA",
+      "xlite-dev",
+      "12K Star",
+      "CUDA教程",
+      "CUDA Kernel",
+      "HGEMM",
+      "FP8 GEMM",
+      "FP4 GEMM",
+      "Flash-Attention",
+      "MMA PTX",
+      "Tensor Core",
+      "cuBLAS性能对齐",
+      "PyTorch算子优化",
+      "600页PDF"
+    ],
+    "summary": "12K星现代 CUDA 系统实战教程与开源书籍（xlite-dev/LeetCUDA，GPLv3协议），提供 600 多页中英文学习笔记、200 多道逐级进阶的 CUDA Kernel 实战题、达到 cuBLAS 98%～100% 性能的 HGEMM/FP8/FP4 GEMM 库以及纯 MMA PTX 构建的 Flash-Attention 实现。",
+    "rating": 5.0,
+    "stars_snapshot": 12000,
+    "added_at": "2026-12-09"
+  },
+  {
     "name": "weightspacelabs/theta (首个直接读取与改写神经网络权重的基础模型 200M/1B/3B)",
     "repo_url": "https://github.com/weightspacelabs/theta",
     "download_url": "https://huggingface.co/collections/weightspacelabs/theta",
