@@ -1,5 +1,31 @@
 [
   {
+    "name": "shengshu-ai/Vidu-S3 (539星生数科技开源实时交互数字人与1080p实时视频编辑引擎)",
+    "repo_url": "https://github.com/shengshu-ai/Vidu-S3",
+    "download_url": "https://huggingface.co/GensPI/Vidu-S3",
+    "x_source": "https://x.com/iecbearli/status/2130125007057801612",
+    "category": "AI 视频",
+    "keywords": [
+      "Vidu-S3",
+      "shengshu-ai",
+      "生数科技",
+      "实时交互数字人",
+      "实时视频编辑",
+      "1080p流式视频",
+      "S3-Studio",
+      "S3-Engine",
+      "S3-Director",
+      "Avatar",
+      "口型同步",
+      "MoE视频模型",
+      "开源视频模型"
+    ],
+    "summary": "539星生数科技开源的实时交互视频生成与编辑框架（shengshu-ai/Vidu-S3），内置 Avatar 实时语音交互数字人与 Editing 实时视频/摄像头画面编辑模型（含 Pro MoE 与 Mini 架构），支持 1080p 实时流式输出与离线 CLI 推理。",
+    "rating": 4.9,
+    "stars_snapshot": 539,
+    "added_at": "2026-12-08"
+  },
+  {
     "name": "knoic/ComfyUI-MiniMaxH3-PrefixStream (234星 MiniMax H3 前缀KV缓存与流式长视频无限接力节点)",
     "repo_url": "https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream",
     "download_url": "https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream",
