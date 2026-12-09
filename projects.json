@@ -1,5 +1,51 @@
 [
   {
+    "name": "YILS-LIN/short-video-factory (6.4K星产品营销短视频一键批量自动剪辑桌面工具)",
+    "repo_url": "https://github.com/YILS-LIN/short-video-factory",
+    "download_url": "https://github.com/YILS-LIN/short-video-factory/releases",
+    "x_source": "https://x.com/18888puys/status/2130577186952290562",
+    "category": "AI 视频",
+    "keywords": [
+      "short-video-factory",
+      "YILS-LIN",
+      "6.4K Star",
+      "短视频工厂",
+      "产品营销视频",
+      "电商带货视频",
+      "AI批量自动剪辑",
+      "跨平台桌面工具",
+      "AGPL-3.0",
+      "GitHub Trending"
+    ],
+    "summary": "6.4K星高颜值跨平台桌面端短视频自动剪辑工具（YILS-LIN/short-video-factory，AGPL-3.0协议），专注产品营销与电商带货泛内容短视频的一键批量自动化生成与剪辑。",
+    "rating": 4.8,
+    "stars_snapshot": 6400,
+    "added_at": "2026-12-09"
+  },
+  {
+    "name": "Toonflow (2.4万星 AI 短剧全流程自动生产线与角色一致性锁死工具)",
+    "repo_url": "https://github.com/search?q=Toonflow",
+    "download_url": "https://github.com/search?q=Toonflow",
+    "x_source": "https://x.com/18888puys/status/2130577186952290562",
+    "category": "AI 视频",
+    "keywords": [
+      "Toonflow",
+      "2.4万Star",
+      "AI短剧神器",
+      "AI编剧",
+      "智能分镜",
+      "镜头脚本",
+      "角色一致性",
+      "换装不串脸",
+      "一键导出视频",
+      "短剧生产线"
+    ],
+    "summary": "2.4万星开源 AI 短剧全流程生产线工具（Toonflow），输入剧本后自动执行 AI 编剧拆解结构、智能分镜出脚本、锁定人物跨镜头与换装角色一致性并支持视频一键导出。",
+    "rating": 4.9,
+    "stars_snapshot": 24000,
+    "added_at": "2026-12-09"
+  },
+  {
     "name": "MiniMax-AI/minimax-code (MIT开源代理编码框架与mcode本地运行时，Token消耗降57.1%)",
     "repo_url": "https://github.com/MiniMax-AI/minimax-code",
     "download_url": "https://github.com/MiniMax-AI/minimax-code",
