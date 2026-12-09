@@ -1,5 +1,31 @@
 [
   {
+    "name": "Misakago/langcore-live2d-studio (零SDK WebGL2 Live2D AI数字人虚拟皮套自动化制作工作台)",
+    "repo_url": "https://github.com/Misakago/langcore-live2d-studio",
+    "download_url": "https://github.com/Misakago/langcore-live2d-studio",
+    "x_source": "https://x.com/bei351009016/status/2130710743255220453",
+    "category": "AI 视频",
+    "keywords": [
+      "langcore-live2d-studio",
+      "Misakago",
+      "Live2D",
+      "AI数字人",
+      "虚拟皮套",
+      "Zero-SDK",
+      "WebGL2",
+      "Banana 3",
+      "Nano Banana 3",
+      "47部件拆分",
+      "Agent自动做皮套",
+      "ARKit面捕",
+      "虚拟主播"
+    ],
+    "summary": "零商业 SDK 依赖的纯 WebGL2 Live2D 工作室（Misakago/langcore-live2d-studio），配合 Banana 3 角色 47 部件拆分方案与详尽教程，可直接交给 AI Agent 自动构建专属 Live2D 虚拟数字人皮套并支持本地 ARKit 面捕驱动。",
+    "rating": 4.8,
+    "stars_snapshot": 0,
+    "added_at": "2026-12-10"
+  },
+  {
     "name": "YILS-LIN/short-video-factory (6.4K星产品营销短视频一键批量自动剪辑桌面工具)",
     "repo_url": "https://github.com/YILS-LIN/short-video-factory",
     "download_url": "https://github.com/YILS-LIN/short-video-factory/releases",
