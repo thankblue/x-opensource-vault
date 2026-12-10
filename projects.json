@@ -1,5 +1,33 @@
 [
   {
+    "name": "agnogad/ohmyrust (专治 AI Agent 写 Rust 工程债的技能包 + 零依赖 CLI 质量门禁)",
+    "repo_url": "https://github.com/agnogad/ohmyrust",
+    "download_url": "https://agnogad.github.io/ohmyrust/",
+    "x_source": "https://x.com/NFT_Chen/status/2130574666029052299",
+    "category": "开发者工具",
+    "keywords": [
+      "ohmyrust",
+      "agnogad",
+      "Rust",
+      "AI Coding",
+      "质量门禁",
+      "RUSTC_WRAPPER",
+      "target清理",
+      "零unwrap",
+      "clippy",
+      "degraded第三态",
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "OpenCode",
+      "Agent Skill"
+    ],
+    "summary": "专治 AI Agent 写 Rust 工程债的开源技能包与零依赖 CLI 工具集（agnogad/ohmyrust），一键注入 Claude Code、Cursor、Codex 与 OpenCode，通过 new/doctor/init/audit/clean/gate 六大命令与 degraded 第三态严格拦截多 wrapper 冲突、target 膨胀、无脑 clone 与生产 unwrap。",
+    "rating": 4.9,
+    "stars_snapshot": null,
+    "added_at": "2026-12-10"
+  },
+  {
     "name": "Misakago/langcore-live2d-studio (零SDK WebGL2 Live2D AI数字人虚拟皮套自动化制作工作台)",
     "repo_url": "https://github.com/Misakago/langcore-live2d-studio",
     "download_url": "https://github.com/Misakago/langcore-live2d-studio",
