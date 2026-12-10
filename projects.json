@@ -1,5 +1,32 @@
 [
   {
+    "name": "Kiteretsu77/CodecOPSD (ComfyUI 原生 MiniMax-H3 视频与图像生成最高 8.8 倍加速节点套件)",
+    "repo_url": "https://github.com/Kiteretsu77/CodecOPSD",
+    "download_url": "https://huggingface.co/spaces/HikariDawn/CodecOPSD-H3-Ref2VA",
+    "x_source": "https://x.com/aiaicreate/status/2130669226927292783",
+    "category": "AI 视频",
+    "keywords": [
+      "CodecOPSD",
+      "Kiteretsu77",
+      "MiniMax-H3",
+      "MiniMax H3加速",
+      "ComfyUI节点",
+      "丢弃冗余Token",
+      "H.264编解码裁剪",
+      "Ref2VA",
+      "提速8.8倍",
+      "12GB显存",
+      "RTX 5080",
+      "RTX 5070 Ti",
+      "LoRA保真",
+      "Extra Acceleration"
+    ],
+    "summary": "专为 ComfyUI 原生 MiniMax-H3 模型打造的推理加速节点套件（Kiteretsu77/CodecOPSD），利用改进版 H.264 视频编解码算法自动识别并丢弃冗余参考 Token 并配合轻量 LoRA 保持画质，在 RTX 5080 上将 480p 视频生成从 475 秒压缩至 54 秒、图像从 47 秒压缩至 21 秒，12GB 显存即可流畅运行。",
+    "rating": 4.9,
+    "stars_snapshot": null,
+    "added_at": "2026-12-10"
+  },
+  {
     "name": "OpenBMB/VoxCPM (VoxCPM2 无分词器 20 亿参数 48kHz 录音棚级开源语音合成与克隆引擎)",
     "repo_url": "https://github.com/OpenBMB/VoxCPM",
     "download_url": "https://github.com/OpenBMB/VoxCPM",
