@@ -1,5 +1,31 @@
 [
   {
+    "name": "OpenBMB/VoxCPM (VoxCPM2 无分词器 20 亿参数 48kHz 录音棚级开源语音合成与克隆引擎)",
+    "repo_url": "https://github.com/OpenBMB/VoxCPM",
+    "download_url": "https://github.com/OpenBMB/VoxCPM",
+    "x_source": "https://x.com/haoge6699/status/2130494391454482898",
+    "category": "AI 音频",
+    "keywords": [
+      "VoxCPM",
+      "VoxCPM2",
+      "OpenBMB",
+      "面壁智能",
+      "MiniCPM-4",
+      "无分词器TTS",
+      "Tokenizer-free",
+      "声音设计",
+      "音色克隆",
+      "48kHz录音棚音质",
+      "30种语言",
+      "Apache 2.0商用",
+      "GitHub Trending"
+    ],
+    "summary": "登顶 GitHub Trending 日榜第一的开源无分词器端到端扩散自回归语音合成系统（OpenBMB/VoxCPM，Apache 2.0协议），最新 VoxCPM2 为基于 MiniCPM-4 内核与 200 万小时语音数据训练的 20 亿参数模型，支持 30 种语言、提示词声音设计、高保真语音克隆与 48kHz 录音棚级音频输出。",
+    "rating": 5.0,
+    "stars_snapshot": 43800,
+    "added_at": "2026-12-10"
+  },
+  {
     "name": "agnogad/ohmyrust (专治 AI Agent 写 Rust 工程债的技能包 + 零依赖 CLI 质量门禁)",
     "repo_url": "https://github.com/agnogad/ohmyrust",
     "download_url": "https://agnogad.github.io/ohmyrust/",
