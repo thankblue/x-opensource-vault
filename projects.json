@@ -1,5 +1,31 @@
 [
   {
+    "name": "YunYouJun/studio (小云梦工坊本地开源 MLX 拟人配音与 30fps 嘴型联动流水线)",
+    "repo_url": "https://github.com/YunYouJun/studio/tree/main/tools/voiceover",
+    "download_url": "https://github.com/YunYouJun/studio",
+    "x_source": "https://x.com/YunYouJun/status/2131365885176938925",
+    "category": "AI 音频",
+    "keywords": [
+      "YunYouJun",
+      "云游君",
+      "小云梦工坊",
+      "studio-voiceover",
+      "Apple MLX",
+      "Mac本地配音",
+      "voiceover-gate",
+      "5s参考音锚点",
+      "跨期音色锁定",
+      "读音字幕解耦",
+      "0.18s护尾音裁切",
+      "4道质量门禁",
+      "30fps嘴型联动"
+    ],
+    "summary": "云游君开源的本地 Apple MLX 拟人化配音质量门禁与口型联动流水线（YunYouJun/studio/tools/voiceover），通过 5 秒参考音锚点锁死跨期视频音色、读音与字幕解耦、0.18s 护尾音裁切、4 道配音单元测试门禁及 30fps 嘴型联动，彻底消除 AI 配音念经感与跨期变声问题。",
+    "rating": 4.9,
+    "stars_snapshot": null,
+    "added_at": "2026-12-11"
+  },
+  {
     "name": "Relic-Studios/ComfyUI-DWD-UltraFrame (2.55G适配器甩掉5B Video VAE，3步直出2K音视频节点包)",
     "repo_url": "https://github.com/Relic-Studios/ComfyUI-DWD-UltraFrame",
     "download_url": "https://huggingface.co/Relic-Studios/DWD-UltraFrame",
