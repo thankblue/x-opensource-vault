@@ -1,5 +1,30 @@
 [
   {
+    "name": "Relic-Studios/ComfyUI-DWD-UltraFrame (2.55G适配器甩掉5B Video VAE，3步直出2K音视频节点包)",
+    "repo_url": "https://github.com/Relic-Studios/ComfyUI-DWD-UltraFrame",
+    "download_url": "https://huggingface.co/Relic-Studios/DWD-UltraFrame",
+    "x_source": "https://x.com/hiwise_aigc/status/2130936940904247586",
+    "category": "AI 视频",
+    "keywords": [
+      "DWD-UltraFrame",
+      "ComfyUI-DWD-UltraFrame",
+      "Relic-Studios",
+      "MiniMax H3",
+      "跳过5B VAE",
+      "2.55G适配器",
+      "3步直出2K音视频",
+      "1到9图参考",
+      "无VAE重编码续写",
+      "8G显存",
+      "ComfyUI v0.46+",
+      "AGPL-3.0"
+    ],
+    "summary": "专为本地运行 MiniMax H3 打造的 ComfyUI 独立加速节点包与 2+1 / 3+1 工作流（Relic-Studios/ComfyUI-DWD-UltraFrame，AGPL-3.0协议），仅需 2.55GB 适配器即可彻底甩掉 5B Video VAE 解码，3 步直出 2K 音视频，通吃文生、图生、首尾帧及 1 到 9 图参考，噪点降低 96% 以上并支持无 VAE 重编码续写，8GB 显存即可 0 OOM 运行。",
+    "rating": 4.9,
+    "stars_snapshot": null,
+    "added_at": "2026-12-11"
+  },
+  {
     "name": "sfumato-ai/seppia (24GB显卡跑Qwen4-35B-A3B + 1M上下文达341.5 tok/s的纯C++20/CUDA裸机推理引擎)",
     "repo_url": "https://github.com/sfumato-ai/seppia",
     "download_url": "https://github.com/sfumato-ai/seppia/releases",
