@@ -1,5 +1,33 @@
 [
   {
+    "name": "sfumato-ai/seppia (24GB显卡跑Qwen4-35B-A3B + 1M上下文达341.5 tok/s的纯C++20/CUDA裸机推理引擎)",
+    "repo_url": "https://github.com/sfumato-ai/seppia",
+    "download_url": "https://github.com/sfumato-ai/seppia/releases",
+    "x_source": "https://x.com/loyu266934/status/2131180878982443408",
+    "category": "AI 推理引擎",
+    "keywords": [
+      "seppia",
+      "sfumato-ai",
+      "Qwen4-35B-A3B",
+      "Inkling-2-Mini",
+      "裸机推理引擎",
+      "C++20",
+      "手写CUDA Kernel",
+      "1M上下文",
+      "SealKV",
+      "DFlash2投机解码",
+      "PLE n-gram内存映射",
+      "341 tok/s",
+      "24GB显存",
+      "RTX 4090 D",
+      "OpenAI与Anthropic双协议"
+    ],
+    "summary": "专精 Qwen4-35B-A3B 与 Inkling-2-Mini 的纯 C++20/CUDA 裸机推理引擎（sfumato-ai/seppia，BUSL-1.1个人免费协议），凭借 SealKV 2.41-bit 量化、PLE n-gram 表系统内存映射与 DFlash2 投机解码，在单张 24GB RTX 4090 D 上拉满 1M 上下文并开启重度思考仍稳跑 341.5 tok/s，原生兼容 OpenAI 与 Anthropic 双协议接口。",
+    "rating": 5.0,
+    "stars_snapshot": null,
+    "added_at": "2026-12-11"
+  },
+  {
     "name": "Kiteretsu77/CodecOPSD (ComfyUI 原生 MiniMax-H3 视频与图像生成最高 8.8 倍加速节点套件)",
     "repo_url": "https://github.com/Kiteretsu77/CodecOPSD",
     "download_url": "https://huggingface.co/spaces/HikariDawn/CodecOPSD-H3-Ref2VA",
