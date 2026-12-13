@@ -1,5 +1,31 @@
 [
   {
+    "name": "mingzi206-gh/GemBridge (2依赖轻量桥梁，让网页版 Gemini 毫秒级接管本地代码、终端与 MCP)",
+    "repo_url": "https://github.com/mingzi206-gh/GemBridge",
+    "download_url": "https://github.com/mingzi206-gh/GemBridge",
+    "x_source": "https://x.com/mingzi206/status/2132093713228992644",
+    "category": "AI 编程",
+    "keywords": [
+      "GemBridge",
+      "mingzi206-gh",
+      "明子206",
+      "网页版Gemini接管本地",
+      "MIT开源",
+      "uvx gembridge",
+      "13.6ms冷启动",
+      "files_search_batch",
+      "单测失败自动回滚",
+      "31条密钥脱敏",
+      "本地MCP打通",
+      "离线OCR",
+      "Win Mac Linux三端"
+    ],
+    "summary": "仅需 2 个 Python 依赖的 MIT 开源跨平台桥接工具（mingzi206-gh/GemBridge），一行命令 uvx --refresh gembridge up 即可让网页版 Gemini 直接操控本地电脑改代码、敲终端、跑单测并打通在线 MCP 与远程主机，v0.12.0 冷启动压至 13.6ms，支持四合一单轮批量代码检索、单测失败自动回滚及 31 条密钥脱敏防泄密。",
+    "rating": 4.9,
+    "stars_snapshot": 511,
+    "added_at": "2026-12-13"
+  },
+  {
     "name": "Tencent-Hunyuan/Hunyuan3D-2 (腾讯混元开源高分辨率带纹理 3D 资产生成大模型)",
     "repo_url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
     "download_url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
