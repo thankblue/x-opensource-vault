@@ -21,8 +21,10 @@
     ],
     "summary": "曾登顶 GitHub Trending 日榜第一的首个开源智能视频制作系统（calesthio/OpenMontage，AGPLv3协议），输入一句自然语言即可全自动完成素材检索搜集、脚本撰写、配音字幕生成与成片剪辑输出，并支持输入爆款视频自动拆解剪辑节奏与运镜规律进行复刻创作。",
     "rating": 4.9,
-    "stars_snapshot": null,
-    "added_at": "2026-12-13"
+    "stars_snapshot": 87372,
+    "added_at": "2026-12-13",
+    "last_pushed": "2026-12-11",
+    "archived": false
   },
   {
     "name": "czg86389-hub/muse2api (2K星将 Muse.ai 逆向封装为 OpenAI 兼容接口与多账号池调度器)",
@@ -45,8 +47,10 @@
     ],
     "summary": "2K星开源 API 封装与号池调度项目（czg86389-hub/muse2api），将 Muse(muse.ai) 逆向封装为标准 OpenAI 兼容接口，支持多账号池统一管理、额度与状态检测、并发智能任务调度及 48 小时 Session 自动续期，覆盖 AI 对话、文生图及文生/图生视频能力。",
     "rating": 4.8,
-    "stars_snapshot": 2000,
-    "added_at": "2026-12-13"
+    "stars_snapshot": 2189,
+    "added_at": "2026-12-13",
+    "last_pushed": "2026-12-06",
+    "archived": false
   },
   {
     "name": "mingzi206-gh/GemBridge (2依赖轻量桥梁，让网页版 Gemini 毫秒级接管本地代码、终端与 MCP)",
@@ -71,7 +75,7 @@
     ],
     "summary": "仅需 2 个 Python 依赖的 MIT 开源跨平台桥接工具（mingzi206-gh/GemBridge），一行命令 uvx --refresh gembridge up 即可让网页版 Gemini 直接操控本地电脑改代码、敲终端、跑单测并打通在线 MCP 与远程主机，v0.12.0 冷启动压至 13.6ms，支持四合一单轮批量代码检索、单测失败自动回滚及 31 条密钥脱敏防泄密。",
     "rating": 4.9,
-    "stars_snapshot": 576,
+    "stars_snapshot": 577,
     "added_at": "2026-12-13",
     "last_pushed": "2026-12-13",
     "archived": false
@@ -95,7 +99,7 @@
     ],
     "summary": "腾讯混元团队开源的高分辨率带纹理 3D 资产生成系统（Tencent-Hunyuan/Hunyuan3D-2），结合几何生成与纹理合成双大模型，输入单张图片或文本即可生成精细几何与高分辨率纹理 3D 模型。",
     "rating": 5.0,
-    "stars_snapshot": 15806,
+    "stars_snapshot": 15808,
     "added_at": "2026-12-13",
     "last_pushed": "2025-10-28",
     "archived": false
@@ -119,7 +123,7 @@
     ],
     "summary": "微软开源的大规模 3D 资产生成引擎（microsoft/TRELLIS），基于统一结构化潜在表征，支持文本或图像生成拓扑干净的 3D 模型，并可导出为 Mesh 网格、3D Gaussians 等多种格式。",
     "rating": 4.9,
-    "stars_snapshot": 14552,
+    "stars_snapshot": 14553,
     "added_at": "2026-12-13",
     "last_pushed": "2026-10-27",
     "archived": false
@@ -376,7 +380,7 @@
     ],
     "summary": "登顶 GitHub Trending 日榜第一的开源无分词器端到端扩散自回归语音合成系统（OpenBMB/VoxCPM，Apache 2.0协议），最新 VoxCPM2 为基于 MiniCPM-4 内核与 200 万小时语音数据训练的 20 亿参数模型，支持 30 种语言、提示词声音设计、高保真语音克隆与 48kHz 录音棚级音频输出。",
     "rating": 5.0,
-    "stars_snapshot": 44063,
+    "stars_snapshot": 44065,
     "added_at": "2026-12-10",
     "last_pushed": "2026-11-09",
     "archived": false
@@ -789,7 +793,7 @@
     ],
     "summary": "52K星全球远程工作与资源权威开源清单（lukasz-madon/awesome-remote-job），汇总全球远程招聘平台、支持全远程办公的公司名录、自由职业机会与远程协作工具。",
     "rating": 4.9,
-    "stars_snapshot": 55920,
+    "stars_snapshot": 55922,
     "added_at": "2026-12-07",
     "last_pushed": "2026-09-21",
     "archived": false
@@ -810,7 +814,7 @@
     ],
     "summary": "HeyGen 开源的网页视频化引擎（heygen-com/hyperframes），可将网页界面与动态元素直接渲染转化为高质量视频。",
     "rating": 4.8,
-    "stars_snapshot": 101755,
+    "stars_snapshot": 101769,
     "added_at": "2026-12-06",
     "last_pushed": "2026-12-13",
     "archived": false
@@ -854,7 +858,7 @@
     ],
     "summary": "Web 端 3D 图形与交互动画事实标准开源库（mrdoob/three.js），可在任意浏览器标签页中直接运行高性能 3D 场景与特效。",
     "rating": 5.0,
-    "stars_snapshot": 121058,
+    "stars_snapshot": 121059,
     "added_at": "2026-12-06",
     "last_pushed": "2026-12-13",
     "archived": false
@@ -875,7 +879,7 @@
     ],
     "summary": "通过 MCP 协议连接 Claude 与 Blender 的开源桥梁（ahujasid/mcp-for-blender），让 AI 直接在 Blender 里创建模型、设置材质与灯光并搭建完整 3D 场景。",
     "rating": 4.9,
-    "stars_snapshot": 38762,
+    "stars_snapshot": 38763,
     "added_at": "2026-12-06",
     "last_pushed": "2026-12-13",
     "archived": false
@@ -896,7 +900,7 @@
     ],
     "summary": "开源产品演示录屏与自动运镜美化工具（getopenscreen/openscreen），自动平滑放大鼠标焦点与交互动作，让普通录屏秒变高级产品广告片。",
     "rating": 4.8,
-    "stars_snapshot": 9397,
+    "stars_snapshot": 9398,
     "added_at": "2026-12-06",
     "last_pushed": "2026-12-13",
     "archived": false
@@ -938,7 +942,7 @@
     ],
     "summary": "专门消除“AI 味”前端模板感的开源设计重构工具（heydamir/unslop），将千篇一律的 AI 生成界面打磨为真正考究的产品级设计。",
     "rating": 4.7,
-    "stars_snapshot": 29774,
+    "stars_snapshot": 29780,
     "added_at": "2026-12-06",
     "last_pushed": "2026-12-11",
     "archived": false
@@ -980,7 +984,7 @@
     ],
     "summary": "专为 Coding Agent 封装的 FFmpeg 技能包（kajisho5/ffmpeg-skill），让智能体自动编写并执行复杂的视频裁剪、拼接、滤镜与转码命令。",
     "rating": 4.8,
-    "stars_snapshot": 16405,
+    "stars_snapshot": 16409,
     "added_at": "2026-12-06",
     "last_pushed": "2026-12-12",
     "archived": false
@@ -1001,7 +1005,7 @@
     ],
     "summary": "由 Paul Bakaus 开源的高标准前端与视觉打磨 Skill（pbakaus/impeccable），规范 AI 编程时的排版、间距与动效细节，让每一帧都像专业出品。",
     "rating": 4.8,
-    "stars_snapshot": 126054,
+    "stars_snapshot": 126057,
     "added_at": "2026-12-06",
     "last_pushed": "2026-12-13",
     "archived": false
@@ -1022,7 +1026,7 @@
     ],
     "summary": "为 AI 编程助手注入系统化 UI/UX 审美判断规则的开源 Skill（Leonxlnx/taste-skill），显著提升 AI 生成界面的视觉高级感。",
     "rating": 4.7,
-    "stars_snapshot": 128926,
+    "stars_snapshot": 128929,
     "added_at": "2026-12-06",
     "last_pushed": "2026-12-13",
     "archived": false
@@ -1043,7 +1047,7 @@
     ],
     "summary": "知名开源作者 Nutlope 开源的人性化设计规范与组件库（Nutlope/hallmark），帮助 AI 生成的应用摆脱冰冷模板感，呈现温暖细腻的品牌质感。",
     "rating": 4.7,
-    "stars_snapshot": 69962,
+    "stars_snapshot": 69964,
     "added_at": "2026-12-06",
     "last_pushed": "2026-11-11",
     "archived": false
@@ -1072,7 +1076,7 @@
     ],
     "summary": "4K星开源 Blender 5.3 全流程 3D 制作 Agent Skills（EL4CTEO/blender-skills），可直接装入 Claude Code、Codex、Gemini CLI 与 Cursor，覆盖三维建模、材质纹理、UV、骨骼绑定、动画、渲染及模型导出。",
     "rating": 4.9,
-    "stars_snapshot": 5842,
+    "stars_snapshot": 5844,
     "added_at": "2026-12-06",
     "last_pushed": "2026-12-11",
     "archived": false
@@ -1097,7 +1101,7 @@
     ],
     "summary": "97.1K星 3Blue1Brown 开源的 Python 数学与科普动画引擎（3b1b/manim），可用代码将复杂公式推导、几何图形与函数变化渲染为高精度动态演示视频。",
     "rating": 4.9,
-    "stars_snapshot": 97691,
+    "stars_snapshot": 97692,
     "added_at": "2026-12-06",
     "last_pushed": "2026-09-09",
     "archived": false
@@ -1145,7 +1149,7 @@
     ],
     "summary": "27.1K星超高速本地语音识别引擎（SYSTRAN/faster-whisper），支持精确到单词级的时间戳输出，可直接批量生成 SRT 字幕文件配合 FFmpeg 自动合成。",
     "rating": 4.9,
-    "stars_snapshot": 27481,
+    "stars_snapshot": 27482,
     "added_at": "2026-12-06",
     "last_pushed": "2026-11-25",
     "archived": false
@@ -1194,7 +1198,7 @@
     ],
     "summary": "69K星全球多媒体处理底层终极引擎（FFmpeg/FFmpeg），支持批量裁剪视频、拼接片段、压制字幕、混音与自动化视频流水线合成输出。",
     "rating": 5.0,
-    "stars_snapshot": 69391,
+    "stars_snapshot": 69393,
     "added_at": "2026-12-06",
     "last_pushed": "2026-12-13",
     "archived": false
@@ -1429,7 +1433,7 @@
     ],
     "summary": "Google 官方开源的终端 AI Agent，将 Gemini 能力直接集成到命令行开发流中，辅助写代码、查 Bug 和自动化任务。",
     "rating": 5.0,
-    "stars_snapshot": 109945,
+    "stars_snapshot": 109944,
     "added_at": "2026-12-05",
     "last_pushed": "2026-12-13",
     "archived": false
@@ -1456,7 +1460,7 @@
     ],
     "summary": "Anthropic 官方开源技能，用真实组件构建可点击/拖拽的完整单文件 Web 应用，告别千篇一律的「假应用」。",
     "rating": 4.8,
-    "stars_snapshot": 207699,
+    "stars_snapshot": 207700,
     "added_at": "2026-12-05",
     "last_pushed": "2026-12-04",
     "archived": false
@@ -1538,7 +1542,7 @@
     ],
     "summary": "完全免费且纯本地运行的音频全能工具，支持声音克隆、视频配音以及高达 646 种语言的语音转录。",
     "rating": 4.5,
-    "stars_snapshot": 126859,
+    "stars_snapshot": 126862,
     "added_at": "2026-12-05",
     "last_pushed": "2026-12-13",
     "archived": false
@@ -2046,7 +2050,7 @@
     ],
     "summary": "12.3K星开源自托管复古游戏 ROM 管理器（rommapp/romm），支持 400+ 游戏平台，自动刮削封面元数据与成就，并可直接在浏览器内启动游玩。",
     "rating": 4.9,
-    "stars_snapshot": 14666,
+    "stars_snapshot": 14667,
     "added_at": "2026-12-05",
     "last_pushed": "2026-12-13",
     "archived": false
@@ -2226,7 +2230,7 @@
     ],
     "summary": "10.7万星现象级开源 Agent 联网插件（Panniantong/Agent-Reach），赋予 AI Agent 同时检索与读取小红书、X、YouTube、B站等全网内容生态的能力。",
     "rating": 4.9,
-    "stars_snapshot": 120036,
+    "stars_snapshot": 120035,
     "added_at": "2026-12-05",
     "last_pushed": "2026-12-12",
     "archived": false
@@ -2485,7 +2489,7 @@
     ],
     "summary": "GitHub 81万星现象级开源 AI Agent 角色库（msitarzewski/agency-agents），内含研发、产品、设计、测试、运营等全套专业岗位的标准化智能体配置，开箱即用。",
     "rating": 5.0,
-    "stars_snapshot": 174954,
+    "stars_snapshot": 174961,
     "added_at": "2026-12-05",
     "last_pushed": "2026-12-03",
     "archived": false
@@ -2512,7 +2516,7 @@
     ],
     "summary": "GitHub 13K+ 星开源全自动短视频生成工具（harry0703/MoneyPrinterTurbo），只需输入主题关键词，自动完成文案撰写、语音合成、字幕生成、素材匹配与视频剪辑导出。",
     "rating": 4.8,
-    "stars_snapshot": 149038,
+    "stars_snapshot": 149037,
     "added_at": "2026-12-05",
     "last_pushed": "2026-12-13",
     "archived": false
@@ -2613,7 +2617,7 @@
     ],
     "summary": "Nous Research 开源的新一代自主执行 AI Agent 框架（Hermes Agent），被社区视为 OpenClaw 的新一代演进方案，支持完整工具调用与本地任务自动化。",
     "rating": 4.8,
-    "stars_snapshot": 271534,
+    "stars_snapshot": 271537,
     "added_at": "2026-12-05",
     "last_pushed": "2026-12-13",
     "archived": false
@@ -2806,7 +2810,7 @@
     ],
     "summary": "GitHub 历史最高星标（46.6万 Stars）的硬核开源教程仓库（codecrafters-io/build-your-own-x），手把手教你用多种编程语言从零实现 Docker、Git、数据库、编译器与神经网络。",
     "rating": 4.9,
-    "stars_snapshot": 569053,
+    "stars_snapshot": 569052,
     "added_at": "2026-12-05",
     "last_pushed": "2026-11-19",
     "archived": false
@@ -2858,7 +2862,7 @@
     ],
     "summary": "14.3万星标现象级开源音视频下载引擎（yt-dlp/yt-dlp），支持 YouTube、B站、X 等上千个网站的高清视频合并、音频提取与字幕下载，也是用 Claude Code Skills 封装开源命令行工具的标杆项目。",
     "rating": 5.0,
-    "stars_snapshot": 215208,
+    "stars_snapshot": 215210,
     "added_at": "2026-12-05",
     "last_pushed": "2026-12-13",
     "archived": false
