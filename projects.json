@@ -1,5 +1,29 @@
 [
   {
+    "name": "czg86389-hub/muse2api (2K星将 Muse.ai 逆向封装为 OpenAI 兼容接口与多账号池调度器)",
+    "repo_url": "https://github.com/czg86389-hub/muse2api",
+    "download_url": "https://github.com/czg86389-hub/muse2api",
+    "x_source": "https://x.com/Wangdaso/status/2132045190873661443",
+    "category": "开发者工具",
+    "keywords": [
+      "muse2api",
+      "czg86389-hub",
+      "Muse.ai",
+      "OpenAI兼容接口",
+      "多账号池轮转",
+      "48h自动续期",
+      "多账号并发调度",
+      "额度查询",
+      "文生图API",
+      "图生视频API",
+      "逆向API封装"
+    ],
+    "summary": "2K星开源 API 封装与号池调度项目（czg86389-hub/muse2api），将 Muse(muse.ai) 逆向封装为标准 OpenAI 兼容接口，支持多账号池统一管理、额度与状态检测、并发智能任务调度及 48 小时 Session 自动续期，覆盖 AI 对话、文生图及文生/图生视频能力。",
+    "rating": 4.8,
+    "stars_snapshot": 2000,
+    "added_at": "2026-12-13"
+  },
+  {
     "name": "mingzi206-gh/GemBridge (2依赖轻量桥梁，让网页版 Gemini 毫秒级接管本地代码、终端与 MCP)",
     "repo_url": "https://github.com/mingzi206-gh/GemBridge",
     "download_url": "https://github.com/mingzi206-gh/GemBridge",
