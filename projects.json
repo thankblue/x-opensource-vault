@@ -1,5 +1,154 @@
 [
   {
+    "name": "Tencent-Hunyuan/Hunyuan3D-2 (腾讯混元开源高分辨率带纹理 3D 资产生成大模型)",
+    "repo_url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
+    "download_url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
+    "x_source": "https://x.com/SolhawkGo/status/2132021898674364787",
+    "category": "3D 与图形学",
+    "keywords": [
+      "Hunyuan3D-2",
+      "Tencent-Hunyuan",
+      "腾讯混元3D",
+      "图生3D模型",
+      "带纹理3D生成",
+      "Hunyuan3D-DiT",
+      "Hunyuan3D-Paint",
+      "PBR贴图",
+      "开源3D大模型"
+    ],
+    "summary": "腾讯混元团队开源的高分辨率带纹理 3D 资产生成系统（Tencent-Hunyuan/Hunyuan3D-2），结合几何生成与纹理合成双大模型，输入单张图片或文本即可生成精细几何与高分辨率纹理 3D 模型。",
+    "rating": 5.0,
+    "stars_snapshot": null,
+    "added_at": "2026-12-13"
+  },
+  {
+    "name": "microsoft/TRELLIS (微软开源结构化潜在空间文本/图像转 3D 资产引擎)",
+    "repo_url": "https://github.com/microsoft/TRELLIS",
+    "download_url": "https://github.com/microsoft/TRELLIS",
+    "x_source": "https://x.com/SolhawkGo/status/2132021898674364787",
+    "category": "3D 与图形学",
+    "keywords": [
+      "TRELLIS",
+      "microsoft",
+      "微软开源3D",
+      "文本转3D",
+      "图像转3D",
+      "SLAT结构化潜空间",
+      "干净网格",
+      "3D Gaussians",
+      "Mesh导出"
+    ],
+    "summary": "微软开源的大规模 3D 资产生成引擎（microsoft/TRELLIS），基于统一结构化潜在表征，支持文本或图像生成拓扑干净的 3D 模型，并可导出为 Mesh 网格、3D Gaussians 等多种格式。",
+    "rating": 4.9,
+    "stars_snapshot": null,
+    "added_at": "2026-12-13"
+  },
+  {
+    "name": "VAST-AI-Research/TripoSR (Tripo & Stability AI 开源秒级单图转 3D 重建模型)",
+    "repo_url": "https://github.com/VAST-AI-Research/TripoSR",
+    "download_url": "https://github.com/VAST-AI-Research/TripoSR",
+    "x_source": "https://x.com/SolhawkGo/status/2132021898674364787",
+    "category": "3D 与图形学",
+    "keywords": [
+      "TripoSR",
+      "VAST-AI-Research",
+      "Stability AI",
+      "单图转3D",
+      "秒级3D重建",
+      "前馈3D模型",
+      "轻量3D生成",
+      "快速原型"
+    ],
+    "summary": "Tripo AI 与 Stability AI 联合开源的快速前馈 3D 重建模型（VAST-AI-Research/TripoSR），单张照片仅需数秒即可生成带颜色的 3D 网格模型，推理极快且硬件门槛低。",
+    "rating": 4.8,
+    "stars_snapshot": null,
+    "added_at": "2026-12-13"
+  },
+  {
+    "name": "pmndrs/react-three-fiber (用 React 声明式组件编写 Three.js 3D 场景的渲染器)",
+    "repo_url": "https://github.com/pmndrs/react-three-fiber",
+    "download_url": "https://github.com/pmndrs/react-three-fiber",
+    "x_source": "https://x.com/SolhawkGo/status/2132021898674364787",
+    "category": "3D 与图形学",
+    "keywords": [
+      "React Three Fiber",
+      "R3F",
+      "pmndrs",
+      "Three.js",
+      "React 3D",
+      "WebGL",
+      "前端3D开发",
+      "声明式3D场景"
+    ],
+    "summary": "Poimandres 生态核心开源库（pmndrs/react-three-fiber），作为 Three.js 的 React 声明式渲染器，可用 React 组件化方式零开销构建复杂 Web 端 3D 场景与交互。",
+    "rating": 5.0,
+    "stars_snapshot": null,
+    "added_at": "2026-12-13"
+  },
+  {
+    "name": "pmndrs/drei (React Three Fiber 现成相机、灯光、控制器与 3D 辅助组件库)",
+    "repo_url": "https://github.com/pmndrs/drei",
+    "download_url": "https://github.com/pmndrs/drei",
+    "x_source": "https://x.com/SolhawkGo/status/2132021898674364787",
+    "category": "3D 与图形学",
+    "keywords": [
+      "drei",
+      "pmndrs",
+      "React Three Fiber",
+      "R3F组件库",
+      "3D相机控制器",
+      "环境光照",
+      "Three.js辅助工具",
+      "Web 3D"
+    ],
+    "summary": "专为 React Three Fiber 打造的开箱即用 3D 辅助组件集合（pmndrs/drei），内置轨道相机控制器、环境光照、材质、阴影与加载器等常用模块，大幅简化 Web 3D 场景搭建。",
+    "rating": 4.9,
+    "stars_snapshot": null,
+    "added_at": "2026-12-13"
+  },
+  {
+    "name": "nerfstudio-project/gsplat (CUDA 加速的高性能 3D 高斯泼溅渲染与训练库)",
+    "repo_url": "https://github.com/nerfstudio-project/gsplat",
+    "download_url": "https://github.com/nerfstudio-project/gsplat",
+    "x_source": "https://x.com/SolhawkGo/status/2132021898674364787",
+    "category": "3D 与图形学",
+    "keywords": [
+      "gsplat",
+      "nerfstudio-project",
+      "3D Gaussian Splatting",
+      "高斯泼溅",
+      "CUDA光栅化",
+      "照片级3D重建",
+      "PyTorch 3D",
+      "实景三维"
+    ],
+    "summary": "Nerfstudio 团队开源的高性能 CUDA 加速 3D 高斯泼溅库（nerfstudio-project/gsplat），支持用多角度真实照片重建并实时渲染照片级真实感三维场景，显存占用低且支持 PyTorch 训练。",
+    "rating": 4.9,
+    "stars_snapshot": null,
+    "added_at": "2026-12-13"
+  },
+  {
+    "name": "alicevision/Meshroom (开源摄影测量与多视图照片转 3D 扫描重建软件)",
+    "repo_url": "https://github.com/alicevision/Meshroom",
+    "download_url": "https://github.com/alicevision/Meshroom/releases",
+    "x_source": "https://x.com/SolhawkGo/status/2132021898674364787",
+    "category": "3D 与图形学",
+    "keywords": [
+      "Meshroom",
+      "AliceVision",
+      "摄影测量",
+      "Photogrammetry",
+      "照片转3D扫描",
+      "多视图三维重建",
+      "开源3D扫描软件",
+      "节点式工作流"
+    ],
+    "summary": "基于 AliceVision 框架的免费开源摄影测量 3D 重建软件（alicevision/Meshroom），导入多角度物体或场景照片即可通过节点流水线自动生成带纹理的高精度 3D 扫描模型。",
+    "rating": 4.8,
+    "stars_snapshot": null,
+    "added_at": "2026-12-13"
+  },
+  {
     "name": "YunYouJun/studio (小云梦工坊本地开源 MLX 拟人配音与 30fps 嘴型联动流水线)",
     "repo_url": "https://github.com/YunYouJun/studio/tree/main/tools/voiceover",
     "download_url": "https://github.com/YunYouJun/studio",
