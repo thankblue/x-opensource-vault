@@ -1,5 +1,30 @@
 [
   {
+    "name": "calesthio/OpenMontage (GitHub日榜#1 首个开源全流程自动搜素材/脚本/配音/剪辑与爆款拉片视频系统)",
+    "repo_url": "https://github.com/calesthio/OpenMontage",
+    "download_url": "https://openmontage.video",
+    "x_source": "https://x.com/0xGky/status/2132125137176584209",
+    "category": "AI 视频",
+    "keywords": [
+      "OpenMontage",
+      "calesthio",
+      "openmontage.video",
+      "智能视频制作系统",
+      "一句话生成视频",
+      "自动搜素材",
+      "自动写脚本",
+      "自动配音字幕",
+      "爆款拉片拆解",
+      "节奏与运镜复刻",
+      "AGPLv3",
+      "GitHub Trending #1"
+    ],
+    "summary": "曾登顶 GitHub Trending 日榜第一的首个开源智能视频制作系统（calesthio/OpenMontage，AGPLv3协议），输入一句自然语言即可全自动完成素材检索搜集、脚本撰写、配音字幕生成与成片剪辑输出，并支持输入爆款视频自动拆解剪辑节奏与运镜规律进行复刻创作。",
+    "rating": 4.9,
+    "stars_snapshot": null,
+    "added_at": "2026-12-13"
+  },
+  {
     "name": "czg86389-hub/muse2api (2K星将 Muse.ai 逆向封装为 OpenAI 兼容接口与多账号池调度器)",
     "repo_url": "https://github.com/czg86389-hub/muse2api",
     "download_url": "https://github.com/czg86389-hub/muse2api",
