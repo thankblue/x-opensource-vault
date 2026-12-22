@@ -27,7 +27,9 @@
     "summary": "纯 Python 标准库零 pip 依赖打造的 sfumato-ai/tela (MiniMax-H3) 本地视频生成非官方 Web 控制台（llclifearts1975/tela-generation-console v64，代码 MIT 协议），面向 Windows + NVIDIA 8GB+ 显存用户，提供首尾帧/人物强化/V2V 动作追踪三模式、9 类 98 项可视化电影镜头与特效选择器、12 镜分镜表、外部视频拖拽续写与接缝 QC 评分、最多 8 路 Multi-LoRA 叠加、Real-CUGAN 超分及 Ollama 本地提示词转换，支持 12 种语言与 5 套主题。",
     "rating": 4.7,
     "stars_snapshot": 10,
-    "added_at": "2026-12-22"
+    "added_at": "2026-12-22",
+    "last_pushed": "2026-12-22",
+    "archived": false
   },
   {
     "name": "huangserva/h3-fight (246星 MiniMax H3 打戏提示词库、自动校验与 ComfyUI 出片 Skill)",
@@ -54,8 +56,10 @@
     ],
     "summary": "246星 MiniMax H3 打戏提示词工程化方法与自动化工具库（huangserva/h3-fight，代码 MIT、提示词库 CC BY-NC 4.0），内置 493 个出过片的镜头块、招式表、踩坑表与六段式写法，可作为 Claude Code / Codex Skill 调用；支持 Python 3.9+ 提交前自动校验（检查.py/查重复.py），可选配合 ComfyUI 一条命令建模板与本地/SSH 远程出片，覆盖打戏、运动、快剪、喜剧与硬件产品广告。",
     "rating": 4.9,
-    "stars_snapshot": 246,
-    "added_at": "2026-12-22"
+    "stars_snapshot": 250,
+    "added_at": "2026-12-22",
+    "last_pushed": "2026-12-20",
+    "archived": false
   },
   {
     "name": "duixcom/Duix-Avatar (16.6K星全免费本地部署 AI 数字人克隆与 8 种语言口播视频生成引擎)",
@@ -81,8 +85,10 @@
     ],
     "summary": "16.6K星全免费开源本地 AI 数字人克隆系统（duixcom/Duix-Avatar），仅需真人视频与声音素材即可在本地离线部署生成数字人口播视频，免按分钟付费并保护隐私，支持声音克隆、文字驱动口型、音画同步与中英日等 8 种语言切换，兼容 Windows 与 Ubuntu。",
     "rating": 4.9,
-    "stars_snapshot": 16600,
-    "added_at": "2026-12-22"
+    "stars_snapshot": 16906,
+    "added_at": "2026-12-22",
+    "last_pushed": "2026-04-21",
+    "archived": false
   },
   {
     "name": "HyRo34/Minimax-H3-Temporal-Latent-Upscaler (v2.1 专治 H3 快动作武戏拖影鬼影的潜空间时序修复与超分)",
@@ -107,13 +113,15 @@
     ],
     "summary": "专治 MiniMax H3 原生 VAE 4倍时间压缩导致快动作武戏拖影鬼影的 ComfyUI 潜空间自适应时序修复与联合空间超分工具（HyRo34/Minimax-H3-Temporal-Latent-Upscaler v2.1），按每 17 帧分块检测快慢并仅对运动窗口 2 步修复拼回，音频同步拉伸防口型漂移，可选放大至 1080p/4倍；RTX 4060 8GB 跑 3 秒 768p 约 145–170 秒（核心权重 CC BY-NC 非商用）。",
     "rating": 4.9,
-    "stars_snapshot": null,
-    "added_at": "2026-12-22"
+    "stars_snapshot": 81,
+    "added_at": "2026-12-22",
+    "last_pushed": "2026-12-22",
+    "archived": false
   },
   {
     "name": "jaseyou/tela-rocm (AMD RDNA3/4 原生 ROCm/HIP 移植版 MiniMax-H3 与四大图像引擎裸机推理框架)",
     "repo_url": "https://github.com/jaseyou/tela-rocm",
-    "download_url": "https://github.com/jaseyou/tela-rocm/releases",
+    "download_url": "https://github.com/jaseyou/tela-rocm/releases/tag/v0.5.23-rocm",
     "x_source": "",
     "category": "AI 推理引擎",
     "keywords": [
@@ -142,8 +150,10 @@
     ],
     "summary": "基于上游 sfumato-ai/tela v0.5.23 的社区 AMD ROCm/HIP 裸机 C++20 推理引擎移植版（jaseyou/tela-rocm，BUSL-1.1协议），针对 R9700(gfx1201) 与 7900 XTX(gfx1100) 深度编写原生零重排 v_wmma 算子，支持 MiniMax-H3 频域加速与 3.26x 原生视频解码、双卡零 NCCL TP=2、PrefixStream 防烧糊续接、Qwen-Image 2.1/Krea 2/Ideogram 4.6-dev/H3-Image 四大图像引擎及 SeedVR2/RelayVSR/SelfLift 3D 超分。",
     "rating": 5.0,
-    "stars_snapshot": 14,
-    "added_at": "2026-12-20"
+    "stars_snapshot": 17,
+    "added_at": "2026-12-20",
+    "last_pushed": "2026-12-18",
+    "archived": false
   },
   {
     "name": "calesthio/OpenMontage (GitHub日榜#1 首个开源全流程自动搜素材/脚本/配音/剪辑与爆款拉片视频系统)",
@@ -167,8 +177,10 @@
     ],
     "summary": "曾登顶 GitHub Trending 日榜第一的首个开源智能视频制作系统（calesthio/OpenMontage，AGPLv3协议），输入一句自然语言即可全自动完成素材检索搜集、脚本撰写、配音字幕生成与成片剪辑输出，并支持输入爆款视频自动拆解剪辑节奏与运镜规律进行复刻创作。",
     "rating": 4.9,
-    "stars_snapshot": null,
-    "added_at": "2026-12-13"
+    "stars_snapshot": 90451,
+    "added_at": "2026-12-13",
+    "last_pushed": "2026-12-18",
+    "archived": false
   },
   {
     "name": "czg86389-hub/muse2api (2K星将 Muse.ai 逆向封装为 OpenAI 兼容接口与多账号池调度器)",
@@ -191,8 +203,10 @@
     ],
     "summary": "2K星开源 API 封装与号池调度项目（czg86389-hub/muse2api），将 Muse(muse.ai) 逆向封装为标准 OpenAI 兼容接口，支持多账号池统一管理、额度与状态检测、并发智能任务调度及 48 小时 Session 自动续期，覆盖 AI 对话、文生图及文生/图生视频能力。",
     "rating": 4.8,
-    "stars_snapshot": 2000,
-    "added_at": "2026-12-13"
+    "stars_snapshot": 2583,
+    "added_at": "2026-12-13",
+    "last_pushed": "2026-12-22",
+    "archived": false
   },
   {
     "name": "mingzi206-gh/GemBridge (2依赖轻量桥梁，让网页版 Gemini 毫秒级接管本地代码、终端与 MCP)",
@@ -217,9 +231,9 @@
     ],
     "summary": "仅需 2 个 Python 依赖的 MIT 开源跨平台桥接工具（mingzi206-gh/GemBridge），一行命令 uvx --refresh gembridge up 即可让网页版 Gemini 直接操控本地电脑改代码、敲终端、跑单测并打通在线 MCP 与远程主机，v0.12.0 冷启动压至 13.6ms，支持四合一单轮批量代码检索、单测失败自动回滚及 31 条密钥脱敏防泄密。",
     "rating": 4.9,
-    "stars_snapshot": 576,
+    "stars_snapshot": 800,
     "added_at": "2026-12-13",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-21",
     "archived": false
   },
   {
@@ -241,7 +255,7 @@
     ],
     "summary": "腾讯混元团队开源的高分辨率带纹理 3D 资产生成系统（Tencent-Hunyuan/Hunyuan3D-2），结合几何生成与纹理合成双大模型，输入单张图片或文本即可生成精细几何与高分辨率纹理 3D 模型。",
     "rating": 5.0,
-    "stars_snapshot": 15806,
+    "stars_snapshot": 16042,
     "added_at": "2026-12-13",
     "last_pushed": "2025-10-28",
     "archived": false
@@ -265,7 +279,7 @@
     ],
     "summary": "微软开源的大规模 3D 资产生成引擎（microsoft/TRELLIS），基于统一结构化潜在表征，支持文本或图像生成拓扑干净的 3D 模型，并可导出为 Mesh 网格、3D Gaussians 等多种格式。",
     "rating": 4.9,
-    "stars_snapshot": 14552,
+    "stars_snapshot": 14665,
     "added_at": "2026-12-13",
     "last_pushed": "2026-10-27",
     "archived": false
@@ -288,7 +302,7 @@
     ],
     "summary": "Tripo AI 与 Stability AI 联合开源的快速前馈 3D 重建模型（VAST-AI-Research/TripoSR），单张照片仅需数秒即可生成带颜色的 3D 网格模型，推理极快且硬件门槛低。",
     "rating": 4.8,
-    "stars_snapshot": 7661,
+    "stars_snapshot": 7759,
     "added_at": "2026-12-13",
     "last_pushed": "2026-06-04",
     "archived": false
@@ -311,7 +325,7 @@
     ],
     "summary": "Poimandres 生态核心开源库（pmndrs/react-three-fiber），作为 Three.js 的 React 声明式渲染器，可用 React 组件化方式零开销构建复杂 Web 端 3D 场景与交互。",
     "rating": 5.0,
-    "stars_snapshot": 34337,
+    "stars_snapshot": 34589,
     "added_at": "2026-12-13",
     "last_pushed": "2026-12-08",
     "archived": false
@@ -334,7 +348,7 @@
     ],
     "summary": "专为 React Three Fiber 打造的开箱即用 3D 辅助组件集合（pmndrs/drei），内置轨道相机控制器、环境光照、材质、阴影与加载器等常用模块，大幅简化 Web 3D 场景搭建。",
     "rating": 4.9,
-    "stars_snapshot": 10264,
+    "stars_snapshot": 10317,
     "added_at": "2026-12-13",
     "last_pushed": "2026-12-08",
     "archived": false
@@ -357,7 +371,7 @@
     ],
     "summary": "Nerfstudio 团队开源的高性能 CUDA 加速 3D 高斯泼溅库（nerfstudio-project/gsplat），支持用多角度真实照片重建并实时渲染照片级真实感三维场景，显存占用低且支持 PyTorch 训练。",
     "rating": 4.9,
-    "stars_snapshot": 6051,
+    "stars_snapshot": 6111,
     "added_at": "2026-12-13",
     "last_pushed": "2026-12-03",
     "archived": false
@@ -380,9 +394,9 @@
     ],
     "summary": "基于 AliceVision 框架的免费开源摄影测量 3D 重建软件（alicevision/Meshroom），导入多角度物体或场景照片即可通过节点流水线自动生成带纹理的高精度 3D 扫描模型。",
     "rating": 4.8,
-    "stars_snapshot": 13163,
+    "stars_snapshot": 13230,
     "added_at": "2026-12-13",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -408,9 +422,9 @@
     ],
     "summary": "云游君开源的本地 Apple MLX 拟人化配音质量门禁与口型联动流水线（YunYouJun/studio/tools/voiceover），通过 5 秒参考音锚点锁死跨期视频音色、读音与字幕解耦、0.18s 护尾音裁切、4 道配音单元测试门禁及 30fps 嘴型联动，彻底消除 AI 配音念经感与跨期变声问题。",
     "rating": 4.9,
-    "stars_snapshot": 68,
+    "stars_snapshot": 69,
     "added_at": "2026-12-11",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-21",
     "archived": false
   },
   {
@@ -435,7 +449,7 @@
     ],
     "summary": "专为本地运行 MiniMax H3 打造的 ComfyUI 独立加速节点包与 2+1 / 3+1 工作流（Relic-Studios/ComfyUI-DWD-UltraFrame，AGPL-3.0协议），仅需 2.55GB 适配器即可彻底甩掉 5B Video VAE 解码，3 步直出 2K 音视频，通吃文生、图生、首尾帧及 1 到 9 图参考，噪点降低 96% 以上并支持无 VAE 重编码续写，8GB 显存即可 0 OOM 运行。",
     "rating": 4.9,
-    "stars_snapshot": 31,
+    "stars_snapshot": 35,
     "added_at": "2026-12-11",
     "last_pushed": "2026-12-09",
     "archived": false
@@ -443,7 +457,7 @@
   {
     "name": "sfumato-ai/seppia (24GB显卡跑Qwen4-35B-A3B + 1M上下文达341.5 tok/s的纯C++20/CUDA裸机推理引擎)",
     "repo_url": "https://github.com/sfumato-ai/seppia",
-    "download_url": "https://github.com/sfumato-ai/seppia/releases/tag/v0.6.4",
+    "download_url": "https://github.com/sfumato-ai/seppia/releases/tag/v0.8.2",
     "x_source": "https://x.com/loyu266934/status/2131180878982443408",
     "category": "AI 推理引擎",
     "keywords": [
@@ -465,9 +479,9 @@
     ],
     "summary": "专精 Qwen4-35B-A3B 与 Inkling-2-Mini 的纯 C++20/CUDA 裸机推理引擎（sfumato-ai/seppia，BUSL-1.1个人免费协议），凭借 SealKV 2.41-bit 量化、PLE n-gram 表系统内存映射与 DFlash2 投机解码，在单张 24GB RTX 4090 D 上拉满 1M 上下文并开启重度思考仍稳跑 341.5 tok/s，原生兼容 OpenAI 与 Anthropic 双协议接口。",
     "rating": 5.0,
-    "stars_snapshot": 580,
+    "stars_snapshot": 1030,
     "added_at": "2026-12-11",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -494,9 +508,9 @@
     ],
     "summary": "专为 ComfyUI 原生 MiniMax-H3 模型打造的推理加速节点套件（Kiteretsu77/CodecOPSD），利用改进版 H.264 视频编解码算法自动识别并丢弃冗余参考 Token 并配合轻量 LoRA 保持画质，在 RTX 5080 上将 480p 视频生成从 475 秒压缩至 54 秒、图像从 47 秒压缩至 21 秒，12GB 显存即可流畅运行。",
     "rating": 4.9,
-    "stars_snapshot": 182,
+    "stars_snapshot": 233,
     "added_at": "2026-12-10",
-    "last_pushed": "2026-12-10",
+    "last_pushed": "2026-12-18",
     "archived": false
   },
   {
@@ -522,7 +536,7 @@
     ],
     "summary": "登顶 GitHub Trending 日榜第一的开源无分词器端到端扩散自回归语音合成系统（OpenBMB/VoxCPM，Apache 2.0协议），最新 VoxCPM2 为基于 MiniCPM-4 内核与 200 万小时语音数据训练的 20 亿参数模型，支持 30 种语言、提示词声音设计、高保真语音克隆与 48kHz 录音棚级音频输出。",
     "rating": 5.0,
-    "stars_snapshot": 44063,
+    "stars_snapshot": 44454,
     "added_at": "2026-12-10",
     "last_pushed": "2026-11-09",
     "archived": false
@@ -552,9 +566,9 @@
     ],
     "summary": "专治 AI Agent 写 Rust 工程债的开源技能包与零依赖 CLI 工具集（agnogad/ohmyrust），一键注入 Claude Code、Cursor、Codex 与 OpenCode，通过 new/doctor/init/audit/clean/gate 六大命令与 degraded 第三态严格拦截多 wrapper 冲突、target 膨胀、无脑 clone 与生产 unwrap。",
     "rating": 4.9,
-    "stars_snapshot": 522,
+    "stars_snapshot": 579,
     "added_at": "2026-12-10",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-18",
     "archived": false
   },
   {
@@ -580,9 +594,9 @@
     ],
     "summary": "零商业 SDK 依赖的纯 WebGL2 Live2D 工作室（Misakago/langcore-live2d-studio），配合 Banana 3 角色 47 部件拆分方案与详尽教程，可直接交给 AI Agent 自动构建专属 Live2D 虚拟数字人皮套并支持本地 ARKit 面捕驱动。",
     "rating": 4.8,
-    "stars_snapshot": 3067,
+    "stars_snapshot": 3912,
     "added_at": "2026-12-10",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -605,9 +619,9 @@
     ],
     "summary": "6.4K星高颜值跨平台桌面端短视频自动剪辑工具（YILS-LIN/short-video-factory，AGPL-3.0协议），专注产品营销与电商带货泛内容短视频的一键批量自动化生成与剪辑。",
     "rating": 4.8,
-    "stars_snapshot": 6463,
+    "stars_snapshot": 6531,
     "added_at": "2026-12-09",
-    "last_pushed": "2026-12-12",
+    "last_pushed": "2026-12-18",
     "archived": false
   },
   {
@@ -657,9 +671,9 @@
     ],
     "summary": "MiniMax 遵循 MIT 协议开源的代理编码框架与本地运行时（MiniMax-AI/minimax-code，命令行 mcode），230 项基准测试得分与 Claude Code 几乎持平的同时单任务 Token 消耗降低 57.1%、请求次数从 132 次降至 26 次，内置前缀冻结、按需工具检索与多步合并执行机制，支持 CLI、TypeScript/Python SDK 与 ACP 编辑器及 OpenAI/Anthropic/Gemini 协议 BYOK。",
     "rating": 5.0,
-    "stars_snapshot": 3531,
+    "stars_snapshot": 3990,
     "added_at": "2026-12-09",
-    "last_pushed": "2026-12-12",
+    "last_pushed": "2026-12-18",
     "archived": false
   },
   {
@@ -686,7 +700,7 @@
     ],
     "summary": "12K星现代 CUDA 系统实战教程与开源书籍（xlite-dev/LeetCUDA，GPLv3协议），提供 600 多页中英文学习笔记、200 多道逐级进阶的 CUDA Kernel 实战题、达到 cuBLAS 98%～100% 性能的 HGEMM/FP8/FP4 GEMM 库以及纯 MMA PTX 构建的 Flash-Attention 实现。",
     "rating": 5.0,
-    "stars_snapshot": 12318,
+    "stars_snapshot": 12344,
     "added_at": "2026-12-09",
     "last_pushed": "2026-12-06",
     "archived": false
@@ -714,15 +728,15 @@
     ],
     "summary": "Weight Space Labs 开源的人类首个神经网络权重基础模型（weightspacelabs/theta，提供 200M/1B/3B 权重），基于 Hugging Face 5 万个模型（2345 种架构、1700 亿权重 Token）训练，可将任意神经网络编码为潜空间向量进行检索、融合、10步权重精炼与潜空间优化。",
     "rating": 5.0,
-    "stars_snapshot": 736,
+    "stars_snapshot": 836,
     "added_at": "2026-12-09",
-    "last_pushed": "2026-12-11",
+    "last_pushed": "2026-12-18",
     "archived": false
   },
   {
     "name": "QwinkleTee/fastsh (Windows 原生 Rust 单文件 AI Agent 命令提速 38 倍与上下文压缩器)",
     "repo_url": "https://github.com/QwinkleTee/fastsh",
-    "download_url": "https://github.com/QwinkleTee/fastsh/releases/tag/v1.4.3",
+    "download_url": "https://github.com/QwinkleTee/fastsh/releases/tag/v2.0.2",
     "x_source": "https://x.com/DLDX028/status/2130125167573758269",
     "category": "开发者工具",
     "keywords": [
@@ -744,9 +758,9 @@
     ],
     "summary": "免费 MIT 开源的单文件 Rust 工具（QwinkleTee/fastsh），用单个 .exe 替代 Windows PowerShell，内置 50+ 常驻内存命令与 150ms 子进程防卡死机制，支持 10–15 条命令并行及 <8.8KB 网页日志压缩，最高为 Antigravity、Claude Code、Codex 与 Cursor 提速 38 倍并省下 48% 额度消耗。",
     "rating": 4.9,
-    "stars_snapshot": 2118,
+    "stars_snapshot": 2793,
     "added_at": "2026-12-08",
-    "last_pushed": "2026-12-10",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -772,7 +786,7 @@
     ],
     "summary": "539星生数科技开源的实时交互视频生成与编辑框架（shengshu-ai/Vidu-S3），内置 Avatar 实时语音交互数字人与 Editing 实时视频/摄像头画面编辑模型（含 Pro MoE 与 Mini 架构），支持 1080p 实时流式输出与离线 CLI 推理。",
     "rating": 4.9,
-    "stars_snapshot": 1598,
+    "stars_snapshot": 2497,
     "added_at": "2026-12-08",
     "last_pushed": "2026-12-10",
     "archived": false
@@ -798,9 +812,9 @@
     ],
     "summary": "234星 MiniMax H3 高性能前缀 KV Caching 与流式长视频 ComfyUI 节点套件（knoic/ComfyUI-MiniMaxH3-PrefixStream），突破单次 15 秒生成上限，让 MiniMax H3 实现平滑无接缝的流式长视频“无限接力”。",
     "rating": 4.9,
-    "stars_snapshot": 318,
+    "stars_snapshot": 474,
     "added_at": "2026-12-07",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -826,7 +840,7 @@
     ],
     "summary": "无需抠图与训练角色 LoRA 的 MiniMax H3 视频整段换主角 ComfyUI 工作流套件（LucianoCirino/h3-side-by-side-chain），采用上下同框临摹画布与真潜空间 22 帧接力，支持 12G–16G 消费级显卡 6 步加速采样无限续写长视频且段间无跳色。",
     "rating": 4.9,
-    "stars_snapshot": 91,
+    "stars_snapshot": 95,
     "added_at": "2026-12-07",
     "last_pushed": "2026-12-02",
     "archived": false
@@ -854,15 +868,15 @@
     ],
     "summary": "21K星吴恩达团队开源的桌面级通用 AI Agent 与底层 Harness SDK（andrewyng/openworker，MIT协议），支持 macOS/Windows 本地文件整理、报告与网页生成、定时任务及 MCP 扩展，提供 Rust 和 TypeScript SDK 封装执行循环、权限控制与多 Agent 协作。",
     "rating": 5.0,
-    "stars_snapshot": 23446,
+    "stars_snapshot": 24140,
     "added_at": "2026-12-07",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
     "name": "ddalcu/mlx-serve (2.8K星苹果 MLX 原生全能本地 AI 工作站 & API 服务器)",
     "repo_url": "https://github.com/ddalcu/mlx-serve",
-    "download_url": "https://github.com/ddalcu/mlx-serve/releases/tag/v26.12.4",
+    "download_url": "https://github.com/ddalcu/mlx-serve/releases/tag/v26.12.6",
     "x_source": "https://x.com/wfg8888/status/2129587919300309206",
     "category": "AI 推理引擎",
     "keywords": [
@@ -882,9 +896,9 @@
     ],
     "summary": "2.8K星基于苹果 MLX 框架打造的原生本地 AI 工作站与推理服务器（ddalcu/mlx-serve，MIT协议），无需 Python 与账号即可纯离线运行聊天、编程、生图、视频、音乐、语音与 3D 模型，并兼容 OpenAI、Anthropic 与 Ollama API。",
     "rating": 5.0,
-    "stars_snapshot": 2866,
+    "stars_snapshot": 2952,
     "added_at": "2026-12-07",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -935,7 +949,7 @@
     ],
     "summary": "52K星全球远程工作与资源权威开源清单（lukasz-madon/awesome-remote-job），汇总全球远程招聘平台、支持全远程办公的公司名录、自由职业机会与远程协作工具。",
     "rating": 4.9,
-    "stars_snapshot": 55920,
+    "stars_snapshot": 56535,
     "added_at": "2026-12-07",
     "last_pushed": "2026-09-21",
     "archived": false
@@ -956,9 +970,9 @@
     ],
     "summary": "HeyGen 开源的网页视频化引擎（heygen-com/hyperframes），可将网页界面与动态元素直接渲染转化为高质量视频。",
     "rating": 4.8,
-    "stars_snapshot": 101755,
+    "stars_snapshot": 112170,
     "added_at": "2026-12-06",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -978,9 +992,9 @@
     ],
     "summary": "现象级开源 React 视频创作框架（remotion-dev/remotion），可用前端组件与数据驱动批量程序化渲染高帧率 MP4 视频。",
     "rating": 5.0,
-    "stars_snapshot": 79290,
+    "stars_snapshot": 80978,
     "added_at": "2026-12-06",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -1000,9 +1014,9 @@
     ],
     "summary": "Web 端 3D 图形与交互动画事实标准开源库（mrdoob/three.js），可在任意浏览器标签页中直接运行高性能 3D 场景与特效。",
     "rating": 5.0,
-    "stars_snapshot": 121058,
+    "stars_snapshot": 122122,
     "added_at": "2026-12-06",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -1021,9 +1035,9 @@
     ],
     "summary": "通过 MCP 协议连接 Claude 与 Blender 的开源桥梁（ahujasid/mcp-for-blender），让 AI 直接在 Blender 里创建模型、设置材质与灯光并搭建完整 3D 场景。",
     "rating": 4.9,
-    "stars_snapshot": 38762,
+    "stars_snapshot": 40752,
     "added_at": "2026-12-06",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-21",
     "archived": false
   },
   {
@@ -1042,9 +1056,9 @@
     ],
     "summary": "开源产品演示录屏与自动运镜美化工具（getopenscreen/openscreen），自动平滑放大鼠标焦点与交互动作，让普通录屏秒变高级产品广告片。",
     "rating": 4.8,
-    "stars_snapshot": 9397,
+    "stars_snapshot": 9869,
     "added_at": "2026-12-06",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -1063,7 +1077,7 @@
     ],
     "summary": "开源手绘路径动画库（alexgreensh/anidoodle），可将草图与矢量图形转化为自然流畅的逐笔手绘绘制动画。",
     "rating": 4.6,
-    "stars_snapshot": 3118,
+    "stars_snapshot": 3341,
     "added_at": "2026-12-06",
     "last_pushed": "2026-12-07",
     "archived": false
@@ -1084,9 +1098,9 @@
     ],
     "summary": "专门消除“AI 味”前端模板感的开源设计重构工具（heydamir/unslop），将千篇一律的 AI 生成界面打磨为真正考究的产品级设计。",
     "rating": 4.7,
-    "stars_snapshot": 29774,
+    "stars_snapshot": 32992,
     "added_at": "2026-12-06",
-    "last_pushed": "2026-12-11",
+    "last_pushed": "2026-12-18",
     "archived": false
   },
   {
@@ -1105,9 +1119,9 @@
     ],
     "summary": "AI 运营的开源免费设计工作室（nexu-io/open-design），提供可扩展的智能视觉与界面设计工作流。",
     "rating": 4.7,
-    "stars_snapshot": 112137,
+    "stars_snapshot": 113130,
     "added_at": "2026-12-06",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -1126,9 +1140,9 @@
     ],
     "summary": "专为 Coding Agent 封装的 FFmpeg 技能包（kajisho5/ffmpeg-skill），让智能体自动编写并执行复杂的视频裁剪、拼接、滤镜与转码命令。",
     "rating": 4.8,
-    "stars_snapshot": 16405,
+    "stars_snapshot": 18515,
     "added_at": "2026-12-06",
-    "last_pushed": "2026-12-12",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -1147,9 +1161,9 @@
     ],
     "summary": "由 Paul Bakaus 开源的高标准前端与视觉打磨 Skill（pbakaus/impeccable），规范 AI 编程时的排版、间距与动效细节，让每一帧都像专业出品。",
     "rating": 4.8,
-    "stars_snapshot": 126054,
+    "stars_snapshot": 129738,
     "added_at": "2026-12-06",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -1168,9 +1182,9 @@
     ],
     "summary": "为 AI 编程助手注入系统化 UI/UX 审美判断规则的开源 Skill（Leonxlnx/taste-skill），显著提升 AI 生成界面的视觉高级感。",
     "rating": 4.7,
-    "stars_snapshot": 128926,
+    "stars_snapshot": 132450,
     "added_at": "2026-12-06",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -1189,7 +1203,7 @@
     ],
     "summary": "知名开源作者 Nutlope 开源的人性化设计规范与组件库（Nutlope/hallmark），帮助 AI 生成的应用摆脱冰冷模板感，呈现温暖细腻的品牌质感。",
     "rating": 4.7,
-    "stars_snapshot": 69962,
+    "stars_snapshot": 72114,
     "added_at": "2026-12-06",
     "last_pushed": "2026-11-11",
     "archived": false
@@ -1218,9 +1232,9 @@
     ],
     "summary": "4K星开源 Blender 5.3 全流程 3D 制作 Agent Skills（EL4CTEO/blender-skills），可直接装入 Claude Code、Codex、Gemini CLI 与 Cursor，覆盖三维建模、材质纹理、UV、骨骼绑定、动画、渲染及模型导出。",
     "rating": 4.9,
-    "stars_snapshot": 5842,
+    "stars_snapshot": 7110,
     "added_at": "2026-12-06",
-    "last_pushed": "2026-12-11",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -1243,7 +1257,7 @@
     ],
     "summary": "97.1K星 3Blue1Brown 开源的 Python 数学与科普动画引擎（3b1b/manim），可用代码将复杂公式推导、几何图形与函数变化渲染为高精度动态演示视频。",
     "rating": 4.9,
-    "stars_snapshot": 97691,
+    "stars_snapshot": 98045,
     "added_at": "2026-12-06",
     "last_pushed": "2026-09-09",
     "archived": false
@@ -1267,7 +1281,7 @@
     ],
     "summary": "37.8K星经典开源 AI 超分辨率增强工具（xinntao/Real-ESRGAN），可将低清模糊照片、截图及逐帧视频素材高清修复并恢复纹理细节。",
     "rating": 4.8,
-    "stars_snapshot": 38116,
+    "stars_snapshot": 38336,
     "added_at": "2026-12-06",
     "last_pushed": "2024-08-06",
     "archived": false
@@ -1291,9 +1305,9 @@
     ],
     "summary": "27.1K星超高速本地语音识别引擎（SYSTRAN/faster-whisper），支持精确到单词级的时间戳输出，可直接批量生成 SRT 字幕文件配合 FFmpeg 自动合成。",
     "rating": 4.9,
-    "stars_snapshot": 27481,
+    "stars_snapshot": 27716,
     "added_at": "2026-12-06",
-    "last_pushed": "2026-11-25",
+    "last_pushed": "2026-12-21",
     "archived": false
   },
   {
@@ -1316,7 +1330,7 @@
     ],
     "summary": "13.2K星开源可视化动画工作台（theatre-js/theatre），提供时间轴、关键帧与缓动曲线调节能力，可配合 AI 快速制作产品宣传片与丝滑网页动效。",
     "rating": 4.7,
-    "stars_snapshot": 13310,
+    "stars_snapshot": 13391,
     "added_at": "2026-12-06",
     "last_pushed": "2024-08-14",
     "archived": false
@@ -1340,9 +1354,9 @@
     ],
     "summary": "69K星全球多媒体处理底层终极引擎（FFmpeg/FFmpeg），支持批量裁剪视频、拼接片段、压制字幕、混音与自动化视频流水线合成输出。",
     "rating": 5.0,
-    "stars_snapshot": 69391,
+    "stars_snapshot": 70182,
     "added_at": "2026-12-06",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -1364,7 +1378,7 @@
     ],
     "summary": "1.2K星开源全场景 Agent 技能库（jasonbitsmith/muse-skills），收录 300 条覆盖工作、开发、邮件与日程托管、内容创作的实战指令与三步用法。",
     "rating": 4.7,
-    "stars_snapshot": 1421,
+    "stars_snapshot": 1631,
     "added_at": "2026-12-06",
     "last_pushed": "2026-10-20",
     "archived": false
@@ -1390,7 +1404,7 @@
     ],
     "summary": "25.3K星工业级可控零样本语音合成模型（index-tts/index-tts），无需训练与微调，仅需几秒录音即可高保真克隆音色，支持中英文及跨语言合成与情感语气控制。",
     "rating": 4.9,
-    "stars_snapshot": 25557,
+    "stars_snapshot": 25635,
     "added_at": "2026-12-05",
     "last_pushed": "2026-09-29",
     "archived": false
@@ -1416,9 +1430,9 @@
     ],
     "summary": "为 Codex、Claude Code 等命令行 Agent 打造的后台任务调度中心（KKKKhazix/agent-autoloop），支持 AI 后台自动接任务并跟进到底，平时静默执行，遇到关键决策才发卡片请人工拍板。",
     "rating": 4.9,
-    "stars_snapshot": 7390,
+    "stars_snapshot": 7572,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -1470,7 +1484,7 @@
     ],
     "summary": "2K星开源垂类 Agent Skill（jangviktor-web/nihaixia，木兰协议），将倪海厦 129 条伤寒论、23 篇金匮、71 篇内经、345 种本草及 849 个真实医案精萃注入 AI，支持用海厦视角做六经辨证与经方参考。",
     "rating": 4.8,
-    "stars_snapshot": 4526,
+    "stars_snapshot": 4612,
     "added_at": "2026-12-05",
     "last_pushed": "2026-12-11",
     "archived": false
@@ -1478,7 +1492,7 @@
   {
     "name": "OpenFilm (HTML+CSS 视频制作与时间线编辑 Agent)",
     "repo_url": "https://github.com/openfilm/openfilm",
-    "download_url": "https://github.com/openfilm/openfilm/releases",
+    "download_url": "https://github.com/openfilm/openfilm/releases/tag/v0.5.8",
     "x_source": "https://x.com/Yarad_ai",
     "category": "AI 视频",
     "keywords": [
@@ -1498,8 +1512,10 @@
     ],
     "summary": "5.8K星 MIT 开源 AI 视频 Agent（openfilm/openfilm），将每个镜头转化为纯 HTML/CSS 动态网页合成视频，并支持类似 CapCut 的可视化时间线拖拽微调与 MP4 导出。",
     "rating": 4.8,
-    "stars_snapshot": 5800,
-    "added_at": "2026-12-05"
+    "stars_snapshot": 11095,
+    "added_at": "2026-12-05",
+    "last_pushed": "2026-12-22",
+    "archived": false
   },
   {
     "name": "GEOFlow 2.0 (开源 GEO 内容工程与多站点分发系统)",
@@ -1524,9 +1540,9 @@
     ],
     "summary": "1.6K星开源 GEO（生成式引擎优化）内容基础设施（yaojingang/GEOFlow），基于 Laravel 重构，支持中心后台多站点内容分发、预置 Schema 站点包、AI 知识库检索及 AI 爬虫识别分析。",
     "rating": 4.7,
-    "stars_snapshot": 4289,
+    "stars_snapshot": 4336,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-12-02",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -1557,7 +1573,7 @@
   {
     "name": "gemini-cli",
     "repo_url": "https://github.com/google-gemini/gemini-cli",
-    "download_url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+    "download_url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
     "x_source": "https://x.com/lwssfxhj/status/2129103396351463689",
     "category": "AI 编程",
     "keywords": [
@@ -1575,9 +1591,9 @@
     ],
     "summary": "Google 官方开源的终端 AI Agent，将 Gemini 能力直接集成到命令行开发流中，辅助写代码、查 Bug 和自动化任务。",
     "rating": 5.0,
-    "stars_snapshot": 109945,
+    "stars_snapshot": 110196,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -1602,9 +1618,9 @@
     ],
     "summary": "Anthropic 官方开源技能，用真实组件构建可点击/拖拽的完整单文件 Web 应用，告别千篇一律的「假应用」。",
     "rating": 4.8,
-    "stars_snapshot": 207699,
+    "stars_snapshot": 210921,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-12-04",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -1630,7 +1646,7 @@
     ],
     "summary": "含 kepano-obsidian 知识库模板、Claude 联动技能 obsidian-skills、Minimal 主题、网页剪藏及迁移工具等 8 个核心仓库。",
     "rating": 4.5,
-    "stars_snapshot": 7065,
+    "stars_snapshot": 7355,
     "added_at": "2026-12-05",
     "last_pushed": "2026-01-09",
     "archived": false
@@ -1664,7 +1680,7 @@
   {
     "name": "VoiceStudio",
     "repo_url": "https://github.com/debpalash/VoiceStudio",
-    "download_url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1",
+    "download_url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2",
     "x_source": "https://x.com/SantiTorAI/status/2121748035101426171",
     "category": "AI 音频",
     "keywords": [
@@ -1684,9 +1700,9 @@
     ],
     "summary": "完全免费且纯本地运行的音频全能工具，支持声音克隆、视频配音以及高达 646 种语言的语音转录。",
     "rating": 4.5,
-    "stars_snapshot": 126859,
+    "stars_snapshot": 134158,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -1711,7 +1727,7 @@
     ],
     "summary": "配合 Muse 和 pi agent 使用的开源技能，自动捕获并动态接入 OpenRouter 最新免费旗舰模型，实现免费额度自动续杯。",
     "rating": 4.2,
-    "stars_snapshot": 851,
+    "stars_snapshot": 870,
     "added_at": "2026-12-05",
     "last_pushed": "2026-12-02",
     "archived": false
@@ -2036,7 +2052,7 @@
     ],
     "summary": "搭载仅 82M 参数 Kokoro 语音模型的开源有声书生成工具（pip install audiblez），几分钟内把 EPUB 电子书本地转为自然流畅的 M4B 有声书，支持 9 国语言与友好 GUI。",
     "rating": 4.7,
-    "stars_snapshot": 9067,
+    "stars_snapshot": 9174,
     "added_at": "2026-12-05",
     "last_pushed": "2026-02-27",
     "archived": false
@@ -2089,9 +2105,9 @@
     ],
     "summary": "开源图像转 3D 资产工具（huangserva/3DCellForge）及微软 4B O-Voxel 模型管线，3 秒内将任意图片转为带完整 PBR 材质的 GLB 网格模型，可直接用于 Blender、Unity 和 Unreal。",
     "rating": 4.7,
-    "stars_snapshot": 2718,
+    "stars_snapshot": 2717,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-08-27",
+    "last_pushed": "2026-12-17",
     "archived": false
   },
   {
@@ -2192,9 +2208,9 @@
     ],
     "summary": "12.3K星开源自托管复古游戏 ROM 管理器（rommapp/romm），支持 400+ 游戏平台，自动刮削封面元数据与成就，并可直接在浏览器内启动游玩。",
     "rating": 4.9,
-    "stars_snapshot": 14666,
+    "stars_snapshot": 14784,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -2220,7 +2236,7 @@
     ],
     "summary": "GitHub 宝藏开源电子书导航与资源库（jbiaojerry/ebook-treasure-chest），汇总文学、经管、心理、技术等热门书籍，直接提供 epub/mobi/azw3 三格式免转换下载。",
     "rating": 4.7,
-    "stars_snapshot": 25496,
+    "stars_snapshot": 25818,
     "added_at": "2026-12-05",
     "last_pushed": "2026-01-13",
     "archived": false
@@ -2270,7 +2286,7 @@
     ],
     "summary": "3K星开源 Nano Banana Pro 提示词工程库（YouMind-OpenLab），收录 703 个成熟免费的精调提示词并带即时画廊预览，支持 16 种语言及引用卡、水彩地图等 12 类实用玩法。",
     "rating": 4.6,
-    "stars_snapshot": 14038,
+    "stars_snapshot": 14138,
     "added_at": "2026-12-05",
     "last_pushed": "2026-11-28",
     "archived": false
@@ -2295,9 +2311,9 @@
     ],
     "summary": "Anthropic 官方开源的 11 个通用职业领域插件仓库（anthropics/knowledge-work-plugins），让 Claude Code 不仅能编程，还能直接承接销售流程、客户跟进、营销策划与数据分析等跨行业工作。",
     "rating": 4.9,
-    "stars_snapshot": 38020,
+    "stars_snapshot": 38548,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-12-11",
+    "last_pushed": "2026-12-18",
     "archived": false
   },
   {
@@ -2320,9 +2336,9 @@
     ],
     "summary": "专为 Claude Code 打造的防封环境清理 Skill（suyuan2022/suyuan-skill），自动审计、备份并安全清理本地 ~/.claude 残留缓存与 Desktop 持久登录态，解决换号后秒死问题。",
     "rating": 4.6,
-    "stars_snapshot": 748,
+    "stars_snapshot": 764,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-12-04",
+    "last_pushed": "2026-12-15",
     "archived": false
   },
   {
@@ -2345,7 +2361,7 @@
     ],
     "summary": "基于内核漏洞 CVE-2026-43499 的 Android 免解锁 Bootloader 临时提权工具（woshimaniubi8/CVE-2026-43499-root-KernelSU），集成嵌入式 KernelSU Jailbreak 模式进行安全权限管理。",
     "rating": 4.8,
-    "stars_snapshot": 572,
+    "stars_snapshot": 713,
     "added_at": "2026-12-05",
     "last_pushed": "2026-12-05",
     "archived": false
@@ -2372,9 +2388,9 @@
     ],
     "summary": "10.7万星现象级开源 Agent 联网插件（Panniantong/Agent-Reach），赋予 AI Agent 同时检索与读取小红书、X、YouTube、B站等全网内容生态的能力。",
     "rating": 4.9,
-    "stars_snapshot": 120036,
+    "stars_snapshot": 122981,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-12-12",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -2445,9 +2461,9 @@
     ],
     "summary": "开源中小学 11 学科结构化 JSON 知识图谱（xiaoyang111222/cn-math-taxonomy），包含 4,234 个知识点、6,671 条先修依赖关系与 17,104 道练习题，支持沿依赖链向上追溯知识盲区。",
     "rating": 4.5,
-    "stars_snapshot": 10949,
+    "stars_snapshot": 11444,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -2631,15 +2647,15 @@
     ],
     "summary": "GitHub 81万星现象级开源 AI Agent 角色库（msitarzewski/agency-agents），内含研发、产品、设计、测试、运营等全套专业岗位的标准化智能体配置，开箱即用。",
     "rating": 5.0,
-    "stars_snapshot": 174954,
+    "stars_snapshot": 177371,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-12-03",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
     "name": "MoneyPrinterTurbo (13K星一键全自动短视频生成工具)",
     "repo_url": "https://github.com/harry0703/MoneyPrinterTurbo",
-    "download_url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12",
+    "download_url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13",
     "x_source": "https://x.com/0xluffy_eth",
     "category": "AI 视频",
     "keywords": [
@@ -2658,9 +2674,9 @@
     ],
     "summary": "GitHub 13K+ 星开源全自动短视频生成工具（harry0703/MoneyPrinterTurbo），只需输入主题关键词，自动完成文案撰写、语音合成、字幕生成、素材匹配与视频剪辑导出。",
     "rating": 4.8,
-    "stars_snapshot": 149038,
+    "stars_snapshot": 150345,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -2734,9 +2750,9 @@
     ],
     "summary": "Redis 创始人 Antirez 用几千行纯 C 代码开源的原生推理引擎（antirez/ds4），专为 DeepSeek V4 Flash 打造，可在 128GB MacBook Pro 上本地运行 1M 超长上下文窗口并驱动完整 Coding Agent。",
     "rating": 5.0,
-    "stars_snapshot": 24593,
+    "stars_snapshot": 25232,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-12-09",
+    "last_pushed": "2026-12-19",
     "archived": false
   },
   {
@@ -2759,9 +2775,9 @@
     ],
     "summary": "Nous Research 开源的新一代自主执行 AI Agent 框架（Hermes Agent），被社区视为 OpenClaw 的新一代演进方案，支持完整工具调用与本地任务自动化。",
     "rating": 4.8,
-    "stars_snapshot": 271534,
+    "stars_snapshot": 275498,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -2784,7 +2800,7 @@
     ],
     "summary": "Obsidian 官方开源浏览器插件（obsidianmd/obsidian-clipper），可将 YouTube 视频转化为带交互字幕的智能阅读器，支持点击字幕跳转进度、播放自动高亮与自动滚动。",
     "rating": 4.7,
-    "stars_snapshot": 5878,
+    "stars_snapshot": 5939,
     "added_at": "2026-12-05",
     "last_pushed": "2026-11-29",
     "archived": false
@@ -2927,9 +2943,9 @@
     ],
     "summary": "清华大学团队开源的 46K 星多智能体互动课堂系统（THU-MAIC/OpenMAIC），输入任意话题或学习材料即可自动生成完整 AI 互动课，包含 AI 老师讲解、AI 同学讨论及课件导出。",
     "rating": 4.9,
-    "stars_snapshot": 47140,
+    "stars_snapshot": 48741,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -2952,9 +2968,9 @@
     ],
     "summary": "GitHub 历史最高星标（46.6万 Stars）的硬核开源教程仓库（codecrafters-io/build-your-own-x），手把手教你用多种编程语言从零实现 Docker、Git、数据库、编译器与神经网络。",
     "rating": 4.9,
-    "stars_snapshot": 569053,
+    "stars_snapshot": 570571,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-11-19",
+    "last_pushed": "2026-12-22",
     "archived": false
   },
   {
@@ -2977,7 +2993,7 @@
     ],
     "summary": "16万星标经典本地开源 Stable Diffusion 图形界面工作台（AUTOMATIC1111/stable-diffusion-webui），支持文生图、图生图、局部重绘、LoRA、ControlNet 及数百个插件扩展。",
     "rating": 4.7,
-    "stars_snapshot": 165436,
+    "stars_snapshot": 165481,
     "added_at": "2026-12-05",
     "last_pushed": "2026-03-02",
     "archived": false
@@ -3004,9 +3020,9 @@
     ],
     "summary": "14.3万星标现象级开源音视频下载引擎（yt-dlp/yt-dlp），支持 YouTube、B站、X 等上千个网站的高清视频合并、音频提取与字幕下载，也是用 Claude Code Skills 封装开源命令行工具的标杆项目。",
     "rating": 5.0,
-    "stars_snapshot": 215208,
+    "stars_snapshot": 217570,
     "added_at": "2026-12-05",
-    "last_pushed": "2026-12-13",
+    "last_pushed": "2026-12-22",
     "archived": false
   }
 ]
