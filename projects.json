@@ -1,5 +1,32 @@
 [
   {
+    "name": "duixcom/Duix-Avatar (16.6K星全免费本地部署 AI 数字人克隆与 8 种语言口播视频生成引擎)",
+    "repo_url": "https://github.com/duixcom/Duix-Avatar",
+    "download_url": "https://github.com/duixcom/Duix-Avatar",
+    "x_source": "https://x.com/hgg1668/status/2135113830166589703",
+    "category": "AI 视频",
+    "keywords": [
+      "Duix-Avatar",
+      "duixcom",
+      "16.6K Star",
+      "AI数字人",
+      "数字人克隆",
+      "本地部署",
+      "离线口播视频",
+      "声音克隆",
+      "文字驱动口型",
+      "音画同步",
+      "8种语言",
+      "Windows Ubuntu",
+      "Docker部署",
+      "虚拟主播"
+    ],
+    "summary": "16.6K星全免费开源本地 AI 数字人克隆系统（duixcom/Duix-Avatar），仅需真人视频与声音素材即可在本地离线部署生成数字人口播视频，免按分钟付费并保护隐私，支持声音克隆、文字驱动口型、音画同步与中英日等 8 种语言切换，兼容 Windows 与 Ubuntu。",
+    "rating": 4.9,
+    "stars_snapshot": 16600,
+    "added_at": "2026-12-22"
+  },
+  {
     "name": "HyRo34/Minimax-H3-Temporal-Latent-Upscaler (v2.1 专治 H3 快动作武戏拖影鬼影的潜空间时序修复与超分)",
     "repo_url": "https://github.com/HyRo34/Minimax-H3-Temporal-Latent-Upscaler",
     "download_url": "https://github.com/HyRo34/Minimax-H3-Temporal-Latent-Upscaler",
