@@ -1,5 +1,35 @@
 [
   {
+    "name": "llclifearts1975/tela-generation-console (零 pip 依赖 MiniMax-H3 本地视频生成非官方 Web 控制台 v64)",
+    "repo_url": "https://github.com/llclifearts1975/tela-generation-console",
+    "download_url": "https://github.com/llclifearts1975/tela-generation-console",
+    "x_source": "",
+    "category": "AI 视频",
+    "keywords": [
+      "tela-generation-console",
+      "llclifearts1975",
+      "sfumato-ai/tela",
+      "MiniMax-H3",
+      "零pip依赖",
+      "Web控制台",
+      "Identity Lock",
+      "V2V动作追踪",
+      "98项电影镜头模式",
+      "分镜表",
+      "视频续写",
+      "接缝QC评分",
+      "Multi-LoRA",
+      "Real-CUGAN超分",
+      "Ollama提示词转换",
+      "12种语言",
+      "MIT开源"
+    ],
+    "summary": "纯 Python 标准库零 pip 依赖打造的 sfumato-ai/tela (MiniMax-H3) 本地视频生成非官方 Web 控制台（llclifearts1975/tela-generation-console v64，代码 MIT 协议），面向 Windows + NVIDIA 8GB+ 显存用户，提供首尾帧/人物强化/V2V 动作追踪三模式、9 类 98 项可视化电影镜头与特效选择器、12 镜分镜表、外部视频拖拽续写与接缝 QC 评分、最多 8 路 Multi-LoRA 叠加、Real-CUGAN 超分及 Ollama 本地提示词转换，支持 12 种语言与 5 套主题。",
+    "rating": 4.7,
+    "stars_snapshot": 10,
+    "added_at": "2026-12-22"
+  },
+  {
     "name": "huangserva/h3-fight (246星 MiniMax H3 打戏提示词库、自动校验与 ComfyUI 出片 Skill)",
     "repo_url": "https://github.com/huangserva/h3-fight",
     "download_url": "https://github.com/huangserva/h3-fight",
