@@ -1,5 +1,33 @@
 [
   {
+    "name": "huangserva/h3-fight (246星 MiniMax H3 打戏提示词库、自动校验与 ComfyUI 出片 Skill)",
+    "repo_url": "https://github.com/huangserva/h3-fight",
+    "download_url": "https://github.com/huangserva/h3-fight",
+    "x_source": "",
+    "category": "AI 视频",
+    "keywords": [
+      "h3-fight",
+      "huangserva",
+      "MiniMax H3",
+      "打戏提示词库",
+      "493镜头块",
+      "提示词检查",
+      "Claude Code Skill",
+      "Codex Skill",
+      "ComfyUI自动出片",
+      "SSH远程出片",
+      "SelfLiftAvatar",
+      "原生2K",
+      "快剪",
+      "产品广告",
+      "CC BY-NC 4.0"
+    ],
+    "summary": "246星 MiniMax H3 打戏提示词工程化方法与自动化工具库（huangserva/h3-fight，代码 MIT、提示词库 CC BY-NC 4.0），内置 493 个出过片的镜头块、招式表、踩坑表与六段式写法，可作为 Claude Code / Codex Skill 调用；支持 Python 3.9+ 提交前自动校验（检查.py/查重复.py），可选配合 ComfyUI 一条命令建模板与本地/SSH 远程出片，覆盖打戏、运动、快剪、喜剧与硬件产品广告。",
+    "rating": 4.9,
+    "stars_snapshot": 246,
+    "added_at": "2026-12-22"
+  },
+  {
     "name": "duixcom/Duix-Avatar (16.6K星全免费本地部署 AI 数字人克隆与 8 种语言口播视频生成引擎)",
     "repo_url": "https://github.com/duixcom/Duix-Avatar",
     "download_url": "https://github.com/duixcom/Duix-Avatar",
