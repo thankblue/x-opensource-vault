@@ -1,5 +1,31 @@
 [
   {
+    "name": "HyRo34/Minimax-H3-Temporal-Latent-Upscaler (v2.1 专治 H3 快动作武戏拖影鬼影的潜空间时序修复与超分)",
+    "repo_url": "https://github.com/HyRo34/Minimax-H3-Temporal-Latent-Upscaler",
+    "download_url": "https://github.com/HyRo34/Minimax-H3-Temporal-Latent-Upscaler",
+    "x_source": "https://x.com/qinghaiwu9527/status/2135246457028657532",
+    "category": "AI 视频",
+    "keywords": [
+      "Minimax-H3-Temporal-Latent-Upscaler",
+      "HyRo34",
+      "MiniMax H3",
+      "武戏拖影修复",
+      "时间压缩鬼影",
+      "潜空间时序修复",
+      "17帧分块检测",
+      "2步修复",
+      "音频同步拉伸",
+      "口型不漂",
+      "1080p超分",
+      "4060 8GB",
+      "ComfyUI"
+    ],
+    "summary": "专治 MiniMax H3 原生 VAE 4倍时间压缩导致快动作武戏拖影鬼影的 ComfyUI 潜空间自适应时序修复与联合空间超分工具（HyRo34/Minimax-H3-Temporal-Latent-Upscaler v2.1），按每 17 帧分块检测快慢并仅对运动窗口 2 步修复拼回，音频同步拉伸防口型漂移，可选放大至 1080p/4倍；RTX 4060 8GB 跑 3 秒 768p 约 145–170 秒（核心权重 CC BY-NC 非商用）。",
+    "rating": 4.9,
+    "stars_snapshot": null,
+    "added_at": "2026-12-22"
+  },
+  {
     "name": "jaseyou/tela-rocm (AMD RDNA3/4 原生 ROCm/HIP 移植版 MiniMax-H3 与四大图像引擎裸机推理框架)",
     "repo_url": "https://github.com/jaseyou/tela-rocm",
     "download_url": "https://github.com/jaseyou/tela-rocm/releases",
